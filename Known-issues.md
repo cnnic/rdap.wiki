@@ -1,4 +1,4 @@
-Title         | Expected response     | Real response    |  example   |  tomcat/jetty/resin run ok?
+Title         | Expected response     | Real response    |  example   |  tomcat7/jetty8/resin4 run ok?
 ------------- | ------------- | ------------- | ------------- | -------------
 Uri is longer than Web container configuration | 400,Json error msg | 400,Html error msg | | N/N/N
 Uri contains null byte \x00   | 400,Json error msg | 400, empty body | domain/cnnic\x00| N/Y/Y
