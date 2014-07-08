@@ -1,4 +1,6 @@
-1. Web container return 400 and empty body when (test tomcat) :
-    1. Long uri than Web container configuration
-    1. Uri contains \x00
-    1. Uri contains single '%',not UTF-8 encoding
+Title         | Expected response     | Real response    |  example
+------------- | ------------- | ------------- | -------------
+Uri is longer than Web container configuration  | 400,Json error msg | 400,Html error msg |
+Uri contains null byte \x00  | 400,Json error msg | 400,Html error msg | domain/cnnic\x00
+Uri contains single '%',not UTF-8 encoding  | 400,Json error msg | 400,Html error msg | domain/cnnic%
+Uri contains '%' with one following word,not UTF-8 encoding  | 400,Json error msg | 400,Html error msg | domain/cnnic%a
