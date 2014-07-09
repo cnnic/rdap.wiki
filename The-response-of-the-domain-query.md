@@ -12,9 +12,9 @@
             ], 
             "links": [
                 {
-                    "value": "http://rdap.cnnic.cn", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "rel": "self", 
-                    "href": "http://rdap.cnnic.cn", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "hreflang": [
                         "en"
                     ], 
@@ -51,9 +51,9 @@
                     ], 
                     "links": [
                         {
-                            "value": "https://rdap1.cnnic.cn/", 
+                            "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                             "rel": "self", 
-                            "href": "https://rdap1.cnnic.cn/", 
+                            "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                             "hreflang": [
                                 "en"
                             ], 
@@ -64,6 +64,14 @@
                             "type": "application/rdap+json"
                         }
                     ]
+                }
+            ], 
+            "links": [
+                {
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s", 
+                    "rel": "self", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s", 
+                    "type": "application/rdap+json"
                 }
             ], 
             "port43": "whois.主机1.测试.中国", 
@@ -88,6 +96,14 @@
                     "218.241.111.96"
                 ]
             }, 
+            "links": [
+                {
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn", 
+                    "rel": "self", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn", 
+                    "type": "application/rdap+json"
+                }
+            ], 
             "port43": "whois.host.cn", 
             "lang": "en"
         }
@@ -160,11 +176,25 @@
                         { }, 
                         "uri", 
                         "http://example.cn"
+                    ], 
+                    [
+                        "lang", 
+                        { }, 
+                        "language-tag", 
+                        "en"
                     ]
                 ]
             ], 
             "roles": [
                 "billing"
+            ], 
+            "links": [
+                {
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-2", 
+                    "rel": "self", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-2", 
+                    "type": "application/rdap+json"
+                }
             ], 
             "events": [
                 {
@@ -196,9 +226,9 @@
             ], 
             "links": [
                 {
-                    "value": "https://rdap1.cnnic.cn/", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "rel": "self", 
-                    "href": "https://rdap1.cnnic.cn/", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "hreflang": [
                         "en"
                     ], 
@@ -209,6 +239,14 @@
                     "type": "application/rdap+json"
                 }
             ]
+        }
+    ], 
+    "links": [
+        {
+            "value": "http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn", 
+            "rel": "self", 
+            "href": "http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn", 
+            "type": "application/rdap+json"
         }
     ], 
     "port43": "whois.example.cn", 
