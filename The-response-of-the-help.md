@@ -11,17 +11,16 @@
             ], 
             "links": [
                 {
-                    "value": "http://rdap.cnnic.cn/help", 
-                    "rel": "related", 
-                    "href": "http://rdap.cnnic.cn/help", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/help", 
+                    "rel": "alternate", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/help", 
                     "hreflang": [
                         "en"
                     ], 
                     "title": [
                         "the help title"
                     ], 
-                    "media": "screen", 
-                    "type": "application/rdap+json"
+                    "type": "text/html"
                 }
             ]
         }
