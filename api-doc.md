@@ -17,11 +17,13 @@ Query Resource         | Example
 Entity | http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 Nameserver |  http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn
 Domain | http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
-IP Network | http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3;http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
+IP Network | http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
+  | http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
 Autonomous System Number | http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
 Help | http://rdap.restfulwhois.org/.well-known/rdap/help
 Domain Search | http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
-Name Server Search | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn;http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
+Name Server Search | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
+  | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
 Entity Search | http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*;
       | http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
 
