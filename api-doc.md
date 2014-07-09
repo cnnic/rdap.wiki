@@ -15,11 +15,10 @@ http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 Syntax: nameserver/<name server name>
 
 Example::
-http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn
-
-The following is the response body for the query:
-
+http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
+
 ### Query Resource-Domain
 
 ```
@@ -27,9 +26,9 @@ Syntax: domain/<domain name>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
+
 ### Query Resource-IP Network
 
 ```
@@ -38,10 +37,9 @@ Syntax: ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
 http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
-
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
+
 ### Query Resource-Autonomous System Number
 
 ```
@@ -49,10 +47,8 @@ Syntax: autnum/<autonomous system number>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
-
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ### Query Resource-Help
 
@@ -61,10 +57,8 @@ Syntax: help
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/help
-
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ### Query Resource-Domain Search
 
@@ -73,10 +67,8 @@ Syntax: domains?name=<domain search pattern>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
-
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ### Query Resource-Name Server Search
 
@@ -87,10 +79,8 @@ Syntax: nameservers?ip=<IP Network search pattern>
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
 http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
-
-The following is the response body for the query:
-
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ### Query Resource-Entity Search
 
@@ -100,11 +90,9 @@ Syntax: entities?handle=<entity handle search pattern>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
-hhttp://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
-
-The following is the response body for the query:
-
+http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
 ```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ## Response Code
 Response Code         | When
