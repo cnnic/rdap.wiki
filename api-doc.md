@@ -7,7 +7,7 @@ Syntax: entity/<handle>
 The following URL would be used to find information for the entity associated with handle et-1:
 http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 
-The following is the response body for the query:
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
 
 ```
 
