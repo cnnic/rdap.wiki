@@ -6,296 +6,6 @@ Syntax: entity/<handle>
 The following URL would be used to find information for the entity associated with handle et-1:
 http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 The following is the response body for the query:
-{
-"rdapConformance":[
-"rdap_level_0"
-],
-"notices":[
-{
-"title":"the notices for response",
-"description":[
-"Service subject to The Registry of the CNNIC.",
-"Copyright (c) 2020 CNNIC"
-],
-"links":[
-{
-"value":"http://rdap.cnnic.cn",
-"rel":"self",
-"href":"http://rdap.cnnic.cn",
-"hreflang":[
-"en"
-],
-"title":[
-"the title of the notice"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"handle":"et-1",
-"vcardArray":[
-"vcard",
-[
-[
-"version",
-{
-},
-"text",
-"4.0"
-],
-[
-"kind",
-{
-},
-"text",
-"individual"
-],
-[
-"fn",
-{
-},
-"text",
-"Joe"
-],
-[
-"adr",
-{
-"type":"work",
-"pref":"1"
-},
-"text",
-[
-"1010",
-"Building 1010",
-"South 4th Street",
-"beijing",
-"BJ",
-"100190",
-"CN"
-]
-],
-[
-"adr",
-{
-"type":"home",
-"pref":"2"
-},
-"text",
-[
-"1011",
-"Building 058",
-"First Street",
-"beijing",
-"BJ",
-"100120",
-"CN"
-]
-],
-[
-"tel",
-{
-"type":"work",
-"pref":"1"
-},
-"uri",
-"tel:+86.01058813179;ext=3179"
-],
-[
-"tel",
-{
-"type":"home",
-"pref":"2"
-},
-"uri",
-"tel:+86.13511110202;ext=0202"
-],
-[
-"email",
-{
-},
-"text",
-"Joe@example.cn"
-],
-[
-"title",
-{
-},
-"text",
-"Research Scientist"
-],
-[
-"org",
-{
-},
-"text",
-"work orgnization"
-],
-[
-"url",
-{
-},
-"uri",
-"http://example.cn"
-]
-]
-],
-"roles":[
-"registrant",
-"noc"
-],
-"publicIds":[
-{
-"type":"cnnic",
-"identifier":"cnnic-1"
-}
-],
-"entities":[
-{
-"handle":"et-5",
-"vcardArray":[
-"vcard",
-[
-[
-"version",
-{
-},
-"text",
-"4.0"
-],
-[
-"kind",
-{
-},
-"text",
-"org"
-],
-[
-"fn",
-{
-},
-"text",
-"Bruce Edward"
-],
-[
-"email",
-{
-},
-"text",
-"bruce@example.cn"
-],
-[
-"title",
-{
-},
-"text",
-"Research Scientist"
-],
-[
-"org",
-{
-},
-"text",
-"example"
-],
-[
-"url",
-{
-},
-"uri",
-"http://example.cn"
-]
-]
-],
-"roles":[
-"sponsor"
-],
-"status":[
-"active"
-],
-"port43":"http://whois.cnnic.cn"
-}
-],
-"remarks":[
-{
-"title":"the remarks title",
-"description":[
-"remarks_description"
-],
-"links":[
-{
-"value":"https://rdap1.cnnic.cn/",
-"rel":"self",
-"href":"https://rdap1.cnnic.cn/",
-"hreflang":[
-"en"
-],
-"title":[
-"link title"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"asEventActor":[
-{
-"eventAction":"registration",
-"eventDate":"2014-05-01T16:18:41Z"
-}
-],
-"status":[
-"active"
-],
-"port43":"http://whois.cnnic.cn",
-"autnums":[
-{
-"handle":"as-1",
-"startAutnum":65536,
-"endAutnum":65536,
-"name":"as-1:65536",
-"type":"DIRECT ALLOCATION",
-"status":[
-"validated"
-],
-"country":"CN",
-"remarks":[
-{
-"title":"the remarks title",
-"description":[
-"remarks_description"
-],
-"links":[
-{
-"value":"https://rdap1.cnnic.cn/",
-"rel":"self",
-"href":"https://rdap1.cnnic.cn/",
-"hreflang":[
-"en"
-],
-"title":[
-"link title"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"events":[
-{
-"eventAction":"registration",
-"eventActor":"et-4",
-"eventDate":"2014-05-28T16:15:14Z"
-}
-],
-"port43":"cnnic.cn",
-"lang":"en"
-}
-]
-}
 
 ```
 
@@ -306,48 +16,7 @@ Syntax: nameserver/<name server name>
 The following URL would be used to find information for the ns1.host.cn name server:
 http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn
 The following is the response body for the query:
-{
-"rdapConformance":[
-"rdap_level_0"
-],
-"notices":[
-{
-"title":"the notices for response",
-"description":[
-"Service subject to The Registry of the CNNIC.",
-"Copyright (c) 2020 CNNIC"
-],
-"links":[
-{
-"value":"http://rdap.cnnic.cn",
-"rel":"self",
-"href":"http://rdap.cnnic.cn",
-"hreflang":[
-"en"
-],
-"title":[
-"the title of the notice"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"handle":"ns-2",
-"ldhName":"ns1.host.cn",
-"unicodeName":"ns1.host.cn",
-"status":[
-"active"
-],
-"ipAddresses":{
-"v4":[
-"218.241.111.96"
-]
-},
-"port43":"whois.host.cn",
-"lang":"en"
-}
+
 ```
 ### Query Resource-Domain
 
@@ -356,242 +25,84 @@ Syntax: domain/<domain name>
 The following URL would be used to find information for the cnnic.cn domain name:
 http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
 The following is the response body for the query:
-{
-"rdapConformance":[
-"rdap_level_0"
-],
-"notices":[
-{
-"title":"the notices for response",
-"description":[
-"Service subject to The Registry of the CNNIC.",
-"Copyright (c) 2020 CNNIC"
-],
-"links":[
-{
-"value":"http://rdap.cnnic.cn",
-"rel":"self",
-"href":"http://rdap.cnnic.cn",
-"hreflang":[
-"en"
-],
-"title":[
-"the title of the notice"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"handle":"dt-2",
-"ldhName":"cnnic.cn",
-"unicodeName":"cnnic.cn",
-"nameServers":[
-{
-"handle":"ns-1",
-"ldhName":"xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s",
-"unicodeName":"主机1.测试.中国",
-"status":[
-"delete prohibited"
-],
-"ipAddresses":{
-"v4":[
-"218.241.111.96"
-]
-},
-"remarks":[
-{
-"title":"the remarks title",
-"description":[
-"remarks_description"
-],
-"links":[
-{
-"value":"https://rdap1.cnnic.cn/",
-"rel":"self",
-"href":"https://rdap1.cnnic.cn/",
-"hreflang":[
-"en"
-],
-"title":[
-"link title"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"port43":"whois.主机1.测试.中国",
-"events":[
-{
-"eventAction":"last changed",
-"eventActor":"et-5",
-"eventDate":"2014-06-12T17:23:46Z"
-}
-],
-"lang":"en"
-},
-{
-"handle":"ns-2",
-"ldhName":"ns1.host.cn",
-"unicodeName":"ns1.host.cn",
-"status":[
-"active"
-],
-"ipAddresses":{
-"v4":[
-"218.241.111.96"
-]
-},
-"port43":"whois.host.cn",
-"lang":"en"
-}
-],
-"secureDNS":{
-"zoneSigned":true,
-"delegationSigned":true,
-"maxSigLife":7200,
-"dsData":[
-{
-"keyTag":12343,
-"algorithm":2,
-"digest":"49FD46E6C4B45C55D4AQ",
-"digestType":1
-}
-],
-"keyData":[
-{
-"flags":256,
-"protocol":2,
-"publicKey":"AQPJ////5Q==",
-"algorithm":1
-}
-]
-},
-"entities":[
-{
-"handle":"et-2",
-"vcardArray":[
-"vcard",
-[
-[
-"version",
-{
-},
-"text",
-"4.0"
-],
-[
-"kind",
-{
-},
-"text",
-"org"
-],
-[
-"fn",
-{
-},
-"text",
-"Grace Smith"
-],
-[
-"email",
-{
-},
-"text",
-"grace@example.cn"
-],
-[
-"title",
-{
-},
-"text",
-"Research Scientist"
-],
-[
-"org",
-{
-},
-"text",
-"example"
-],
-[
-"url",
-{
-},
-"uri",
-"http://example.cn"
-]
-]
-],
-"roles":[
-"billing"
-],
-"events":[
-{
-"eventAction":"registration",
-"eventActor":"et-1",
-"eventDate":"2014-05-01T16:18:41Z"
-}
-],
-"status":[
-"delete prohibited"
-],
-"port43":"http://whois.cnnic.cn"
-}
-],
-"status":[
-"active"
-],
-"publicIds":[
-{
-"type":"IANA",
-"identifier":"IANA-1"
-}
-],
-"remarks":[
-{
-"title":"the remarks title",
-"description":[
-"remarks_description"
-],
-"links":[
-{
-"value":"https://rdap1.cnnic.cn/",
-"rel":"self",
-"href":"https://rdap1.cnnic.cn/",
-"hreflang":[
-"en"
-],
-"title":[
-"link title"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"port43":"whois.example.cn",
-"events":[
-{
-"eventAction":"last changed",
-"eventActor":"et-2",
-"eventDate":"2014-05-19T16:18:59Z"
-}
-],
-"lang":"en"
-}
+
 ```
 ### Query Resource-IP Network
+
+```
+Syntax: ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
+The following URL would be used to find information for the most specific network containing 218.0.0.3:
+http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
+The following URL would be used to find information for the most specific network containing 218.241.0.0/30:
+http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
+The following is the response body for the query:
+
+```
 ### Query Resource-Autonomous System Number
+
+```
+Syntax: autnum/<autonomous system number>
+The following URL would be used to find information describing autonomous system number 1:
+http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
+The following is the response body for the query:
+
+```
+
 ### Query Resource-Help
+
+```
+Syntax: help
+The following URL would be used to return "help" information:
+http://rdap.restfulwhois.org/.well-known/rdap/help
+The following is the response body for the query:
+
+```
+
 ### Query Resource-Domain Search
+
+```
+Syntax: domains?name=<domain search pattern>
+Searches for domain information are of the form
+   /domains?name=XXXX
+
+The following URL would be used to find DNR information for domain names matching the "c*" pattern:
+http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
+
+The following is the response body for the query:
+
+```
+
 ### Query Resource-Name Server Search
+
+```
+Syntax: nameservers?name=<nameserver search pattern>
+Syntax: nameservers?ip=<IP Network search pattern>
+
+
+The following URL would be used to find DNR information for name server names matching the "n*.cn" pattern:
+http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
+The following URL would be used to search for name server names that resolve to the "218.241.111.96" address:
+http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
+
+The following is the response body for the query:
+
+```
+
 ### Query Resource-Entity Search
+
+```
+Syntax: entities?fn=<entity name search pattern>
+Syntax: entities?handle=<entity handle search pattern>
+
+The following URL would be used to find information for entity names matching the "Jo*n" pattern:
+http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
+The following URL would be used to find information for entity handles matching the "et*" pattern:
+hhttp://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
+
+The following is the response body for the query:
+
+```
+
 Query Resource         | Path Segment Specification   |  Response
 ------------- | -------------  | -------------
 Entity | [Section 3.1.5 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.1.5) | [Section 6.1 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-6.1)
