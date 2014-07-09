@@ -1,52 +1,10 @@
 # API DOC
 ## Brief Introduction Of Use
-### IP Network query
-Syntax: ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
-For example, the following URL would be used to find information for
-   the most specific network containing 218.0.0.3:
-http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
-The following is an example response body for this query:
-{
-"rdapConformance":[
-"rdap_level_0"
-],
-"notices":[
-{
-"title":"the notices for response",
-"description":[
-"Service subject to The Registry of the CNNIC.",
-"Copyright (c) 2020 CNNIC"
-],
-"links":[
-{
-"value":"http://rdap.cnnic.cn",
-"rel":"self",
-"href":"http://rdap.cnnic.cn",
-"hreflang":[
-"en"
-],
-"title":[
-"the title of the notice"
-],
-"media":"screen",
-"type":"application/rdap+json"
-}
-]
-}
-],
-"handle":"218.0.0.3-v4",
-"startAddress":"218.0.0.3",
-"endAddress":"218.0.0.3",
-"ipVersion":"V4",
-"name":"cnnic-3",
-"type":"DIRECT ALLOCATION",
-"country":"CN",
-"status":[
-"pending update"
-],
-"port43":"whois.cnnic.cn",
-"lang":"en"
-}
+Query Resource         | Path Segment Specification   |  The Response
+------------- | -------------  | -------------
+IP Network | [Section 3.1.1 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.1.1) | [Section 6.4 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-6.4)
+
+
 ## Response Code
 Response Code         | When
 ------------- | -------------
