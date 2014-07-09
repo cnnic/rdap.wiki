@@ -12,9 +12,9 @@
             ], 
             "links": [
                 {
-                    "value": "http://rdap.cnnic.cn", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "rel": "self", 
-                    "href": "http://rdap.cnnic.cn", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "hreflang": [
                         "en"
                     ], 
@@ -124,6 +124,12 @@
                 { }, 
                 "uri", 
                 "http://example.cn"
+            ], 
+            [
+                "lang", 
+                { }, 
+                "language-tag", 
+                "en"
             ]
         ]
     ], 
@@ -184,11 +190,25 @@
                         { }, 
                         "uri", 
                         "http://example.cn"
+                    ], 
+                    [
+                        "lang", 
+                        { }, 
+                        "language-tag", 
+                        "en"
                     ]
                 ]
             ], 
             "roles": [
                 "sponsor"
+            ], 
+            "links": [
+                {
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-5", 
+                    "rel": "self", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-5", 
+                    "type": "application/rdap+json"
+                }
             ], 
             "status": [
                 "active"
@@ -204,9 +224,9 @@
             ], 
             "links": [
                 {
-                    "value": "https://rdap1.cnnic.cn/", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "rel": "self", 
-                    "href": "https://rdap1.cnnic.cn/", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "hreflang": [
                         "en"
                     ], 
@@ -217,6 +237,14 @@
                     "type": "application/rdap+json"
                 }
             ]
+        }
+    ], 
+    "links": [
+        {
+            "value": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1", 
+            "rel": "self", 
+            "href": "http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1", 
+            "type": "application/rdap+json"
         }
     ], 
     "asEventActor": [
@@ -248,9 +276,9 @@
                     ], 
                     "links": [
                         {
-                            "value": "https://rdap1.cnnic.cn/", 
+                            "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                             "rel": "self", 
-                            "href": "https://rdap1.cnnic.cn/", 
+                            "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                             "hreflang": [
                                 "en"
                             ], 
@@ -261,6 +289,14 @@
                             "type": "application/rdap+json"
                         }
                     ]
+                }
+            ], 
+            "links": [
+                {
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/autnum/65536", 
+                    "rel": "self", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/autnum/65536", 
+                    "type": "application/rdap+json"
                 }
             ], 
             "events": [
@@ -275,5 +311,4 @@
         }
     ]
 }
-
 ```
