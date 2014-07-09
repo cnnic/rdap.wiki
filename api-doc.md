@@ -9,5 +9,8 @@ Response Code         | When
 415 | Request With invalid media type:'Accept' header is not 'application/rdap+json'
 401 | Unauthorized
 403 | Forbidden
-403 | Forbidden
-403 | Forbidden
+405 | Method Not Allowed.Only 'GET' method is allowed.
+500 | Internal Server Error
+301 | Moved Permanently, client should request for the url by 'Location' in Response header
+429 | Too Many Requests
+509 | Bandwidth Limit Exceeded, server is busy, client should try later
