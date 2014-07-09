@@ -14,7 +14,7 @@ http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 ```
 Syntax: nameserver/<name server name>
 
-Example::
+Example:
 http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-query) for the response body of the query above.
