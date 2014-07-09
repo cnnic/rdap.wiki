@@ -24,7 +24,7 @@ Help | http://rdap.restfulwhois.org/.well-known/rdap/help
 Domain Search | http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
 Name Server Search | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
   | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
-Entity Search | http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*;
+Entity Search | http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
       | http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
 
 ## Response Code
