@@ -1,6 +1,6 @@
 # API DOC
 ## Brief Introduction Of Use
-Query Resource         | Path Segment Specification   |  The Response
+Query Resource         | Path Segment Specification   |  Response
 ------------- | -------------  | -------------
 Entity | [Section 3.1.5 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.1.5) | [Section 6.1 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-6.1)
 Nameserver | [Section 3.1.4 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.1.4) | [Section 6.2 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-6.2)
