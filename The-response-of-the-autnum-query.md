@@ -12,9 +12,9 @@
             ], 
             "links": [
                 {
-                    "value": "http://rdap.cnnic.cn", 
+                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "rel": "self", 
-                    "href": "http://rdap.cnnic.cn", 
+                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/", 
                     "hreflang": [
                         "en"
                     ], 
@@ -36,6 +36,14 @@
         "transfer prohibited"
     ], 
     "country": "CN", 
+    "links": [
+        {
+            "value": "http://rdap.restfulwhois.org/.well-known/rdap/autnum/1", 
+            "rel": "self", 
+            "href": "http://rdap.restfulwhois.org/.well-known/rdap/autnum/19", 
+            "type": "application/rdap+json"
+        }
+    ], 
     "port43": "cnnic.cn", 
     "lang": "en"
 }
