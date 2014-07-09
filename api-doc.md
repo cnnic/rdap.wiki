@@ -12,6 +12,18 @@ Domain Search | [Section 3.2.1 of the draft-ietf-weirds-rdap-query-10](http://to
 Name Server Search | [Section 3.2.2 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.2.2) | [Section 9 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-9)
 Entity Search | [Section 3.2.3 of the draft-ietf-weirds-rdap-query-10](http://tools.ietf.org/html/draft-ietf-weirds-rdap-query-10#section-3.2.3) | [Section 9 of the draft-ietf-weirds-json-response-07](http://tools.ietf.org/html/draft-ietf-weirds-json-response-07#section-9)
 
+Query Resource         | Example   
+------------- | -------------  
+Entity | http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
+Nameserver |  http://rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host.cn
+Domain | http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
+IP Network | http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3;http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
+Autonomous System Number | http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
+Help | http://rdap.restfulwhois.org/.well-known/rdap/help
+Domain Search | http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
+Name Server Search | http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn;http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
+Entity Search | http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*;http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
+
 ## Response Code
 Response Code         | When
 ------------- | -------------
