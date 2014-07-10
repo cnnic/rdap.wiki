@@ -11,9 +11,9 @@
             ], 
             "links": [
                 {
-                    "value": "http://rdap.restfulwhois.org/.well-known/rdap/help", 
+                    "value": "https://github.com/cnnic/rdap/wiki/api-doc", 
                     "rel": "alternate", 
-                    "href": "http://rdap.restfulwhois.org/.well-known/rdap/help", 
+                    "href": "https://github.com/cnnic/rdap/wiki/api-doc", 
                     "hreflang": [
                         "en"
                     ], 
