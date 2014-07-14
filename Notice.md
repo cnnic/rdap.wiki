@@ -1,13 +1,13 @@
-## Instruction:
+### Instruction:
 The differences between the system implemention and the requirements are recorded in this text,we adjust the requirement to fit the needs of system implemention.
 
-## About result of query:
+### About result of query:
 1.  For the request of Headers Accept, we set specified charset to illegal value. Example: request 123,and result in 415. 
 2. There can be only one * contained in the request,if the url contains more than one *,result in 422.
    For nameserver query，if it is lauched by ip and the request url contains * ,result in 400.
 3. Duplicated records are displayed only one time for status and roles fields, but not for other fields.
 
-## About the process:
+### About the process:
 1. NFKC is provided only in the domain and nameserver query or search,and these parameters are stored in the database after formatted by NFKC,and all letters must be lowercase.
 2. For unicode character in domain and nameserver search，query them directly instead of encode by punycode.
 3. For [tel] field, if it is in {vcard} section and is irregular,it is not displayed. 
@@ -24,7 +24,7 @@ The differences between the system implemention and the requirements are recorde
    For ip and autnum query,if it does not exist in the database,redirect it.
    If the url which is redirected is the same with your server,return 404.Otherwise,return 301.
 
-## About source data:
+### About source data:
 1. If the [ref] field value is "self" or "related",the [type] field value MUST be "application/rdap+json".
    The source data provider MUST keep this relationship correctly.
 1. Notices ,remarks,help and description,these fields are required in notice description.
@@ -34,7 +34,7 @@ The differences between the system implemention and the requirements are recorde
 1. If the high ip address in ipv6 is NULL in the database,this item is not considered as a query result.
    So is the case which the low ip address in ipv4 is larger than `2 to the power of 32`.
 
-## Others:
+### Others:
 1. The policy configuration will be functional after restart the system.
    If a field which is required is also in the policy configuration,the field still complies with policy.
    It is strongly suggested that do not put the required field in the policy.
