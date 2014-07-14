@@ -35,7 +35,7 @@ The differences between the system implemention and the requirements are recorde
    * NOTICE: if the source data from database is unconsistent with the requirement,we still display them.
 1. It is suggested that / ? and * characters can not be displayed in [handle] and [fn] field when query entity.
 1. If the high ip address in ipv6 is NULL in the database,this item is not considered as a query result.
-   So is the case which the low ip address in ipv4 is larger than 2 to the power of 32.
+   So is the case which the low ip address in ipv4 is larger than `2 to the power of 32`.
 
 ## Others:
 1. The policy configuration will be functional after restart the system.
