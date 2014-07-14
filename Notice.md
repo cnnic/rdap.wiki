@@ -1,5 +1,5 @@
 ## Instruction:
-The differences between the system implemention and the requirements are recorded in this section,we adjust the requirement to fit the needs of system implemention.
+The differences between the system implemention and the requirements are recorded in this text,we adjust the requirement to fit the needs of system implemention.
 
 ## About result of query:
 1.  For the request of Headers Accept, we set specified charset to illegal value. Example: request 123,and result in 415. 
