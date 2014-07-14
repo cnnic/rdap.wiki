@@ -1,10 +1,29 @@
 $TOMCAT_HOME/webapps/rdap/WEB-INF/classes/rdap.properties
 
+For test purpose, the first 3 properties - 'localServiceUrl','inTlds','notInTlds' must be configured.
+
+(lines start with '#' are comments)
+
 ```
-#'localServiceUrl' value change to local RDAP service url, This value is used in redirect service to check if redirect url is local service url, and will ignore the redirect if is local service url.
+#local service url,without sheme.This value is used in redirect service, 
+#to check if redirect url is local service url, and ignore the redirect 
+#if is local service url.
 localServiceUrl=rdap.restfulwhois.org
-#'inTlds' value change to puny name of tlds in this registry, splited by ';'.Only in this list can query.
-inTlds=cn;xn--fiqs8sx
-#'notInTlds' value change to puny name of tlds NOT in this registry, splited by ';'. Tlds  in this list can NOT be query, and will query redirect instead.
+#puny name of tlds in this registry, splited by ';'.Only in this list can
+#be query.
+inTlds=cn;xn--fiqs8sx;
+#tlds not in this registry, splited by ';'.
+#tlds in this list can not be query,and will query redirect instead.
+#NOT-IN-TLDS is higher priority than IN-TLDs.
 notInTlds=edu.cn
+#max size for search.
+maxsizeSearch=5
+#batch size for search.
+batchsizeSearch=100
+#minSecondsAccessIntervalAnonymous
+minSecondsAccessIntervalAnonymous=-1
+#minSecondsAccessIntervalAuthed
+minSecondsAccessIntervalAuthed=-1
+#max concurrent query count. 0 means not limit.
+maxConcurrentCount=0
 ```
