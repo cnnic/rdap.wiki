@@ -3,12 +3,10 @@ The differences between the system implemention and the requirements are recorde
 
 ## About result of query:
 1.  For the request of Headers Accept, we set specified charset to illegal value. Example: request 123,and result in 415. 
-2.  For querying a single character like % or %+，result as 400，and the headers and body section are not   required.
-   If the request url contains \ character,no message is returned.
-3. There can be only one * contained in the request,if the url contains more than one *,result in 422.
+2. There can be only one * contained in the request,if the url contains more than one *,result in 422.
    For nameserver query，if it is lauched by ip and the request url contains * ,result in 400.
-4. Duplicated records are displayed only one time for status and roles fields, but not for other fields.
-5. For a long long url,result as 400 which handled by the server such as Tomcat,the system does not reponse.
+3. Duplicated records are displayed only one time for status and roles fields, but not for other fields.
+4. For a long long url,result as 400 which handled by the server such as Tomcat,the system does not reponse.
 
 ## About the process:
 1. NFKC is provided only in the domain and nameserver query or search,and these parameters are stored in the database after formatted by NFKC,and all letters must be lowercase.
