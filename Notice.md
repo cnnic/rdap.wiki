@@ -15,7 +15,7 @@ The differences between the system implemention and the requirements are recorde
 2. For unicode character in domain and nameserver search，query them directly instead of encode by punycode.
 3. For [tel] field, if it is in {vcard} section and is irregular,it is not displayed. 
    If it is in {entity} section,the rule is: 
-   * <1>  must start with + 
+   * <1>  MUST start with + 
    * <2>  contains one digital number at least
    * <3>  composed of -  . (  ) and digital number after +
    * <4>  composed of -  .  (  ) and digital number in extention part
