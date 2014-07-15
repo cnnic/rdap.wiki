@@ -4,6 +4,7 @@
 * URI and parameters must be encoded in UTF-8.
 * Unknown parameters will be ignored.
 * Support HTTP BASIC authencation, when use BASIC authencation, HTTPS must be used.
+* Response is in JSON format. Response code see 'Response Code' section.
 
 Examples:
 
