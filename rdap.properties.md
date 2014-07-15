@@ -20,10 +20,10 @@ notInTlds=edu.cn
 maxsizeSearch=5
 #batch size for search.
 batchsizeSearch=100
-#minSecondsAccessIntervalAnonymous
+#minSecondsAccessInterval for anonymous request. <=0 means no limit.
 minSecondsAccessIntervalAnonymous=-1
-#minSecondsAccessIntervalAuthed
+#minSecondsAccessInterval for authenticated request. <=0 means no limit.
 minSecondsAccessIntervalAuthed=-1
-#max concurrent query count. 0 means not limit.
+#max concurrent query count. 0 means no limit. Should less than web container's max threads.
 maxConcurrentCount=0
 ```
