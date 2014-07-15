@@ -5,7 +5,7 @@ For test purpose, the first 3 properties - 'localServiceUrl','inTlds','notInTlds
 (lines start with '#' are comments)
 
 ```
-#local service url,without sheme.This value is used in redirect service, 
+#local service url,without scheme.This value is used in redirect service, 
 #to check if redirect url is local service url, and ignore the redirect 
 #if is local service url.
 localServiceUrl=rdap.restfulwhois.org
