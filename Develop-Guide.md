@@ -10,5 +10,10 @@
 1. Import the following project to eclipse: 
    ```
       rdap-webapp 
+   ```
 
+## Generate Java Doc
+
+   ```
+      mvn javadoc:javadoc -Dencoding=UTF-8
    ```
