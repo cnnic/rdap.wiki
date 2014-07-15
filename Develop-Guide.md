@@ -1,8 +1,8 @@
 ## Develop With Eclipse
 1. Download and install maven 3.x : [maven download&install](http://maven.apache.org/download.cgi)
-1. Download project, and init project
+1. Fork this project on github, and clone to your workspace. $YOUR_GITHUB_USERNAME is your username.
     ```
-    git clone http://github.com/cnnic/rdap.git
+    git clone http://github.com/$YOUR_GITHUB_USERNAME/rdap.git
     cd rdap/rdap-webapp
     mvn eclipse:eclipse -Dwtpversion=1.0
     ```
@@ -11,7 +11,8 @@
    ```
       rdap-webapp 
    ```
-
+## Code Conversion
+We follows [Checkstyle](http://checkstyle.sourceforge.net/) conventions. Refer to this [checkstyle.xml]() config file for further detail.
 ## Generate Java Doc
 
    ```
