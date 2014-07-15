@@ -1,10 +1,10 @@
 ## Brief Introduction Of Use
 * Only support HTTP 'GET' method
-* Only 'application/rdap+json' media type, that is, 'Accept' in HTTP header must be 'application/rdap+json'
+* Media type must be 'application/rdap+json', in 'Accept' header.
 * URI and parameters must be encoded in UTF-8.
 * Unknown parameters will be ignored.
-* Support HTTP BASIC authencation, when use BASIC authencation, HTTPS must be used.
-* Response is in JSON format. Response code see 'Response Code' section.
+* Support HTTP BASIC authencation.When useing BASIC authencation, HTTPS must be used.
+* Response is in JSON format. See 'Response Code' section for Response code.
 
 Examples:
 
