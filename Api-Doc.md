@@ -11,14 +11,14 @@ Examples:
 * Request without authentication:
 
 	```
-		Request URL: /.well-known/rdap/entity/et-1
+		Request URL: http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 		Request Method:GET
 		Accept:application/rdap+json
 	```
 * Request with HTTP BASIC authentication: 
 
 	```
-		Request URL: /.well-known/rdap/entity/et-1
+		Request URL: https://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 		Request Method:GET
 		Accept:application/rdap+json
 		Authorization: BASIC $BASE64_ENCODED_USERNAME_PASSWORD
