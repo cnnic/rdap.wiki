@@ -1,4 +1,30 @@
 ## Brief Introduction Of Use
+* Only support HTTP 'GET' method
+* Only 'application/rdap+json' media type, that is, 'Accept' in HTTP header must be 'application/rdap+json'
+* URI and parameters must be encoded in UTF-8.
+* Unknown parameters will be ignored.
+* Support HTTP BASIC authencation, when use BASIC authencation, HTTPS must be used.
+
+Examples:
+
+* Request without authentication:
+
+	```
+		Request URL: /.well-known/rdap/entity/et-1
+		Request Method:GET
+		Accept:application/rdap+json
+	```
+* Request with HTTP BASIC authentication: 
+
+	```
+		Request URL: /.well-known/rdap/entity/et-1
+		Request Method:GET
+		Accept:application/rdap+json
+		Authorization: BASIC $BASE64_ENCODED_USERNAME_PASSWORD
+	```
+($BASE64_ENCODED_USERNAME_PASSWORD must be replaced by base64 encoded "username:password" string.)
+
+## Api
 ### Query Entity
 ```
 URI: /entity/<handle>
