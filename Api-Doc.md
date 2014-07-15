@@ -1,110 +1,98 @@
 ## Brief Introduction Of Use
-### Query Resource-Entity
+### Query Entity
 ```
-Syntax: entity/<handle>
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
+URI: /entity/<handle>
+Example: http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body.
 
-### Query Resource-Nameserver
+### Query Nameserver
 
 ```
-Syntax: nameserver/<name server name>
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
+URI: /nameserver/<name server name>
+Example: http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-query) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-query) for the response body.
 
-### Query Resource-Domain
+### Query Domain
 
 ```
-Syntax: domain/<domain name>
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
+URI: /domain/<domain name>
+Example: http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-query) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-query) for the response body.
 
-### Query Resource-IP Network
+### Query IP Network
 
 ```
-Syntax: ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
+URI: /ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
 http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-IP-network-query) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-IP-network-query) for the response body.
 
-### Query Resource-Autonomous System Number
-
-```
-Syntax: autnum/<autonomous system number>
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
-```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-autnum-query) for the response body of the query above.
-
-### Query Resource-Help
+### Query Autonomous System Number
 
 ```
-Syntax: help
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/help
+URI: /autnum/<autonomous system number>
+Example: http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-help) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-autnum-query) for the response body.
 
-### Query Resource-Domain Search
+### Query Help
 
 ```
-Syntax: domains?name=<domain search pattern>
-
-Example:
-http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
+URI: /help
+Example: http://rdap.restfulwhois.org/.well-known/rdap/help
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-search) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-help) for the response body.
 
-### Query Resource-Name Server Search
+### Query Domain Search
 
 ```
-Syntax: nameservers?name=<nameserver search pattern>
-Syntax: nameservers?ip=<IP Network search pattern>
+URI: /domains?name=<domain search pattern>
+Example: http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
+```
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-search) for the response body.
+
+### Query Name Server Search
+
+```
+URI: /nameservers?name=<nameserver search pattern>
+URI: /nameservers?ip=<IP Network search pattern>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
 http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-search) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-search) for the response body.
 
-### Query Resource-Entity Search
+### Query Entity Search
 
 ```
-Syntax: entities?fn=<entity name search pattern>
-Syntax: entities?handle=<entity handle search pattern>
+URI: /entities?fn=<entity name search pattern>
+URI: /entities?handle=<entity handle search pattern>
 
 Example:
 http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
 http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
 ```
-[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-search) for the response body of the query above.
+[Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-search) for the response body.
 
 ## Response Code
 Response Code         | When
 ------------- | -------------
 200 | Ok
-404 | Not found
+404 | Not found for query
 400 | Request uri is invalid, or parameter is invalid
-422 | Unsupported search string : more than one '\*' in q; q starts with '\*'; q is '\*'
-415 | Request with invalid media type:'Accept' header is not 'application/rdap+json'
-401 | Unauthorized
-403 | Forbidden
-405 | Method Not Allowed.Only 'GET' method is allowed.
+422 | Unsupported search string : more than one '\*' in q, or q starts with '\*', or q is '\*'
+415 | Request with invalid media type: 'Accept' header is not 'application/rdap+json'
+401 | Unauthorized: authentication failed
+403 | Forbidden: the query object is forbidden for this client
+405 | Method Not Allowed. Only 'GET' method is allowed
 500 | Internal Server Error
 301 | Moved Permanently, client should request for the url by 'Location' in Response header
-429 | Too Many Requests
+429 | Too Many Requests, client should wait for a moment before query
 509 | Bandwidth Limit Exceeded: server is busy, client should try later
