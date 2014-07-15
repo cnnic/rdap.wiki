@@ -41,3 +41,4 @@ The differences between the system implemention and the requirements are recorde
 2. Conformance and errormessage service will take effect after restart the system.
 3. The system does not verify the HTTP version.
 4. The system does not support the share of resource cross-domain.
+5. Tested Operating environment:Red Hat Enterprise Linux Server release 5.3; CentOS release 5.7; Windows7; Windows8
