@@ -4,7 +4,7 @@
 ### About the process:
 1. NFKC is provided only in the domain and nameserver query or search,and these parameters are stored in the database after formatted by NFKC,and all letters must be lowercase.
 2. For unicode character in domain and nameserver search，query them directly instead of encode by punycode.
-3. For [tel] field, if it is in {vcard} section and is irregular,it is not displayed. 
+3. For [tel] field in {vcard} section and is irregular,it is not displayed. 
    If it is in {entity} section,the rule is: 
    * <1>  MUST start with + 
    * <2>  contains one digital number at least
