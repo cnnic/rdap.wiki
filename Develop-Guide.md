@@ -13,7 +13,7 @@
    ```
 
 ## Code Conversion
-We follows [Checkstyle](http://checkstyle.sourceforge.net/) conventions. Refer to this [checkstyle.xml]() config file for further detail.
+We follows [Checkstyle](http://checkstyle.sourceforge.net/) conventions. Refer to this [checkstyle.xml](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-webapp/checkstyle/checkstyle.xml) config file for further detail.
 ## Generate Java Doc
 
    ```
