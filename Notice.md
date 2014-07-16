@@ -12,7 +12,7 @@
    * <4>  composed of -  .  (  ) and digital number in extention part
 4. For [entities] nested in {entity}，if the inner entity is the same with the outer entity,we do not display it.
 5. For the space character before or after the url parameter in querying {entity}, we trim the space.
-6. Count the reverse domain in the nameserver as the common domain.
+6. Count the reverse domain in the nameserver as the common domain, that is, not query reverse nameserver by its original-network.
 7. For redirection to multi-ip,display only one in the return Header Location.The only one is the first item             of the result which queried from database.
 8. For domain and nameserver query,if the url parameter does not belong to a registry,redirect it.
    For ip and autnum query,if it does not exist in the database,redirect it.
