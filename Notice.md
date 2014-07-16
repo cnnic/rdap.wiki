@@ -21,8 +21,7 @@
 ### About source data:
 1. If the [ref] field value is "self" or "related",the [type] field value MUST be "application/rdap+json".
    The source data provider MUST keep this relationship correctly.
-1. Notices ,remarks,help and description,these fields are required in notice description.
-   Once the fields value from RDAP_NOTICE is unconsistent with the ones from RDAP_NOTICE_DESCRIPTION,the description field will not be displayed.
+1. 'description' is required in Notices ,remarks,help.Once the fields value from RDAP_NOTICE is unconsistent with the ones from RDAP_NOTICE_DESCRIPTION,the description field will not be displayed.
    * NOTICE: if the source data from database is unconsistent with the requirement,we still display them.
 1. It is suggested that / ? and * characters can not be displayed in [handle] and [fn] field when query entity.
 1. If the high ip address in ipv6 is NULL in the database,this item is not considered as a query result.
