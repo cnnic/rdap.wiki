@@ -1,8 +1,5 @@
 ### About result of query:
-1.  For the request of Headers Accept, we set specified charset to illegal value. Example: request 123,and result in 415. 
-2. There can be only one * contained in the request,if the url contains more than one *,result in 422.
-   For nameserver query，if it is lauched by ip and the request url contains * ,result in 400.
-3. Duplicated records are displayed only one time for status and roles fields, but not for other fields.
+1. Duplicated records are displayed only one time for status and roles fields, but not for other fields.
 
 ### About the process:
 1. NFKC is provided only in the domain and nameserver query or search,and these parameters are stored in the database after formatted by NFKC,and all letters must be lowercase.
