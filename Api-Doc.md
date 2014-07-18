@@ -23,7 +23,7 @@ Examples:
 		Accept:application/rdap+json
 		Authorization: BASIC $BASE64_ENCODED_USERNAME_PASSWORD
 	```
-($BASE64_ENCODED_USERNAME_PASSWORD must be replaced by base64 encoded "username:password" string.)
+($BASE64_ENCODED_USERNAME_PASSWORD must be replaced by base64 encoded "username:password" string. Certificate for rdap.restfulwhois.org is [here](https://github.com/cnnic/rdap/raw/master/rdap-webapp/build/rdap.cer))
 
 ## Api
 ### Query Entity
