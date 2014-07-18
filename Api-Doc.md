@@ -3,7 +3,7 @@
 * Media type must be 'application/rdap+json', in 'Accept' header.
 * URI and parameters must be encoded in UTF-8.
 * Unknown parameters will be ignored.
-* Support HTTP BASIC authencation.When useing BASIC authencation, HTTPS must be used.
+* Support HTTP BASIC authentication.When useing BASIC authentication, HTTPS must be used.
 * Response is in JSON format. See 'Response Code' section for Response code.
 
 Examples:
