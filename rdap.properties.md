@@ -14,7 +14,7 @@ localServiceUrl=rdap.restfulwhois.org
 inTlds=cn;xn--fiqs8sx;
 #tlds not in this registry, splited by ';'.
 #tlds in this list can not be query,and will query redirect instead.
-#NOT-IN-TLDS is higher priority than IN-TLDs.
+#NOT-IN-TLDS has higher priority than IN-TLDs.
 notInTlds=edu.cn
 #max size for search.
 maxsizeSearch=5
