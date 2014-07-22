@@ -8,7 +8,8 @@ name server | query | rdap.restfulwhois.org/.well-known/rdap/nameserver/ns1.host
 	 | search by ip | 	rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
 entity	 | query | 	rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 	 | search | 	rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
-as number | 	query	 | rdap.restfulwhois.org/.well-known/rdap/autnum/62464
+as number | 	query 2 byte	 | rdap.restfulwhois.org/.well-known/rdap/autnum/62464
+         | 	query 4 byte	 | rdap.restfulwhois.org/.well-known/rdap/autnum/167295
 ip	 | v4 | 	rdap.restfulwhois.org/.well-known/rdap/ip/218.241.111.1
 	 | v6	 | rdap.restfulwhois.org/.well-known/rdap/ip/3000:0DB8:0000:0000:0000:0000:1428:0000
 help	 | query | 	rdap.restfulwhois.org/.well-known/rdap/help
