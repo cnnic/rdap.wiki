@@ -1,0 +1,10 @@
+server package diagram
+![server package diagram](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/doc/design/org.rdap.port43.server.png)
+command package diagram
+![command package diagram](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/doc/design/org.rdap.port43.service.command.png)
+format package diagram
+![format package diagram](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/doc/design/org.rdap.port43.service.format.png)
+service package diagram
+![service package diagram](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/doc/design/org.rdap.port43.service.png)
+util package diagram
+![util package diagram](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/doc/design/org.rdap.port43.util.png)
