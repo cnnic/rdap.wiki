@@ -2,7 +2,7 @@
 1. Get executable jar file 'rdap-proxy43-jar-with-dependencies.jar'. 
 
    There are two methods to get this file:
-   * Get [jar file](https://github.com/cnnic/rdap/raw/dev/rdap-proxy43/build/rdap-proxy43-jar-with-dependencies.jar) builded by JDK6.
+   * Get from [here](https://github.com/cnnic/rdap/raw/dev/rdap-proxy43/build/rdap-proxy43-jar-with-dependencies.jar) for jar builded with JDK6.
    * Build from source (skip the following 3 steps if you have build rdap-webapp already)
       *  [Install maven3] (http://maven.apache.org/download.cgi#Installation) or higer version
       *  Make a dir used to download source code and build, which is called 'WORK_DIR'
