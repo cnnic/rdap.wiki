@@ -22,10 +22,12 @@
 
 3. Download configuration file from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties). 
 
-   Copy this file "proxy43.properties" to $PROXY43_INSTALL_DIR, and edit it:
+   Copy this file "proxy43.properties" to $PROXY43_INSTALL_DIR.
+
+   You can change "rdapServerBaseUrl" to other existing RDAP service URL.
    ``` 
       #rdapServerBaseUrl
-      rdapServerBaseUrl=http://218.241.106.149:8301/rdap/
+      rdapServerBaseUrl=http://rdap.restfulwhois.org/
       #service port
       servicePort=43
       #manage port,userd for shutdown server
