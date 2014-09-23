@@ -20,9 +20,7 @@
 		```
 2. Copy rdap-proxy43-jar-with-dependencies.jar to a dir to run proxy43, and we call it $PROXY43_INSTALL_DIR.
 
-3. Download configuration file from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties). 
-
-   Copy this file "proxy43.properties" to $PROXY43_INSTALL_DIR.
+3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.
 
    You can change "rdapServerBaseUrl" to other existing RDAP service URL.
    ``` 
