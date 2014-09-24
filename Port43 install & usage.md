@@ -36,8 +36,10 @@
 			java -jar rdap-proxy43-jar-with-dependencies.jar start 
 		```
    * Test if it is runing ok
+
+     Run jwhois command, in Linux/OS X for example:
 	   	```
-		whois -h localhost cnnic.cn
+		whois -h $PORT43_HOST cnnic.cn     #$PORT43_HOST must be replaced by real port43 host
 		```
 	It's ok if response contains 'rdapConformance'. 
    * Shutdown
