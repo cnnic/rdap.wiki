@@ -65,3 +65,73 @@ examples:
 ```
     whois domains nsIp=218.241.111.44
 ```
+### Query nameserver
+```
+whois nameserver {nameserver name}
+    type: nameserver
+    parameter: nameserver name
+```
+examples:
+```
+    whois nameserver ns.cnnic.cn
+```
+### Search nameserver by name
+```
+whois nameservers {nameserver name search pattern}
+    type: nameservers
+    parameter: nameserver name search pattern
+```
+examples:
+```
+    whois nameservers ns*.cn
+```
+### Search nameserver by IP of nameserver
+```
+whois nameservers ip={IP of nameserver}
+    type: nameservers
+    parameter: IP of nameserver
+```
+examples:
+```
+    whois nameservers ip=218.241.111.44
+```
+### Query as number
+```
+whois as {as number}
+    type: as
+    parameter: as number
+```
+examples:
+```
+    whois as 2345
+```
+### Query entity
+```
+whois entity {entity handle}
+    type: entity
+    parameter: entity handle
+```
+examples:
+```
+    whois entity handle_of_an_entity
+```
+### Search entity by entity name
+```
+whois entities fn={entity name search pattern}
+    type: entities
+    parameter: entity name search pattern
+```
+examples:
+```
+    whois entities fn=John*
+```
+### Search entity by entity handle
+```
+whois entities fn={entity handle search pattern}
+    type: entities
+    parameter: entity handle search pattern
+```
+examples:
+```
+    whois entities handle=handle_of_John*
+```
