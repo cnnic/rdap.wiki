@@ -18,23 +18,12 @@
 		(target/rdap-proxy43-jar-with-dependencies.jar  is the result file)
 	
 		```
-2. Copy rdap-proxy43-jar-with-dependencies.jar to a dir to run proxy43, and we call it $PROXY43_INSTALL_DIR.
+2. Copy rdap-proxy43-jar-with-dependencies.jar to proxy43 install directory, and we call it $PROXY43_INSTALL_DIR.
 
 3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.
 
-   You can edit this file, and change "rdapServerBaseUrl" to other existing RDAP service URL.
-   ``` 
-      #rdapServerBaseUrl
-      rdapServerBaseUrl=http://rdap.restfulwhois.org/
-      #service port
-      servicePort=43
-      #manage port,userd for shutdown server
-      managePort=9999
-      #minSecondsAccessInterval,in milliseconds. For unlimit, set this to -1.
-      minSecondsAccessInterval=1000
-      #text formater:
-      responseFormater=org.restfulwhois.rdap.port43.service.format.TextFormater
-   ``` 
+   You can edit this file for production use, see [here]()
+
 4. Start up
    * Start up tomcat
 	   
