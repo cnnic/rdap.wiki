@@ -25,7 +25,7 @@
    You can edit this file for production use, see [here](proxy43.properties)
 
 4. Start up
-   * Start up tomcat
+   * Start up
 	   
 		```
 		[in Linux/OS X, open a shell and execute command:]
@@ -33,14 +33,19 @@
 			nohup java -jar rdap-proxy43-jar-with-dependencies.jar start &
 		[in Windows, open command prompt window and execute command:]
 			cd $PROXY43_INSTALL_DIR		#$PROXY43_INSTALL_DIR must be replaced by real dir
-			java -jar rdap-proxy43-jar-with-dependencies.jar shutdown 
+			java -jar rdap-proxy43-jar-with-dependencies.jar start 
 		```
-
    * Test if it is runing ok
 	   	```
 		whois -h localhost cnnic.cn
 		```
 	It's ok if response contains 'rdapConformance'. 
+   * Shutdown
+	   
+		```
+		cd $PROXY43_INSTALL_DIR		#$PROXY43_INSTALL_DIR must be replaced by real dir
+		java -jar rdap-proxy43-jar-with-dependencies.jar shutdown
+		```
 
 ### Usage
 
