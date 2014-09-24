@@ -22,7 +22,7 @@
 
 3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.
 
-   You can edit this file for production use, see [here]()
+   You can edit this file for production use, see [here](proxy43.properties)
 
 4. Start up
    * Start up tomcat
