@@ -51,4 +51,4 @@
 
 ### Usage
 
-TBD
+[api](https://github.com/cnnic/rdap/wiki/Port43-Api-Doc)
