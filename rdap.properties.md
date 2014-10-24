@@ -8,7 +8,7 @@ For test purpose, the first 3 properties - 'localServiceUrl','inTlds','notInTlds
 #local service url,without scheme.This value is used in redirect service, 
 #to check if redirect url is local service url, and ignore the redirect 
 #if is local service url.
-localServiceUrl=rdap.restfulwhois.org
+localServiceUrl=http://rdap.restfulwhois.org
 #puny name of tlds in this registry, splited by ';'.Only in this list can
 #be query.
 inTlds=cn;xn--fiqs8sx;
