@@ -2,7 +2,8 @@
 -------------  | ------------- | -------------
 domain | 	dnr domain query	 | /domain/cnnic.cn <br>/domain/中国互联网络信息中心.中国
 	 | rir domain query | 	/domain/111.241.218.in-addr.arpa <br> /domain/111.241.218.in-addr.arpa <br> /domain/F.F.F.F.F.F.F.F.F.F.F.F.F.1.0.0.0.0.0.0.0.0.0.0.0.0.0.3.ip6.arpa
-	 | dnr domain search | /domains?name=xn-*
+	 | dnr domain search by domain name| /domains?name=xn-*
+	 | dnr domain search by ns Ldh name| /domains?nsLdhName=ns1.host*.cn
 name server | query | /nameserver/ns1.host.cn <br>/nameserver/ns1.主机.中国
 	 | search by name | 	/nameservers?name=ns1*.cn
 	 | search by ip | 	/nameservers?ip=218.241.111.96
