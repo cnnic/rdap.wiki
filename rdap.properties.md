@@ -11,7 +11,7 @@ For test purpose, the first 3 properties - 'localServiceUrl','inTlds','notInTlds
 localServiceUrl=http://rdap.restfulwhois.org
 #puny name of tlds in this registry, splited by ';'.Only in this list can
 #be query.
-inTlds=cn;xn--fiqs8sx;
+inTlds=cn;xn--fiqs8s;arpa
 #tlds not in this registry, splited by ';'.
 #tlds in this list can not be query,and will query redirect instead.
 #NOT-IN-TLDS has higher priority than IN-TLDs.
