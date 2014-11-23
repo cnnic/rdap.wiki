@@ -1,4 +1,4 @@
-* spring-applicationContext.xml: base configuration, and load other spring configuration files.
+* spring-applicationContext.xml: base configuration, and load other spring config files.
 * spring-bootstrap.xml: bootstrap handler and job.
 * spring-initData-errorMessage.xml: constants for error messages.
 * spring-initData-notice.xml: constants for notices.
