@@ -8,6 +8,11 @@
    Modify all DAO implementation class, such as DomainQueryDaoImpl:
  * Change DAO implementation according to your own database schema.
  * Add your custom columns to query result, by wrapping these custom columns into your custom model object, and then set this custom model object into query result model object.
+1. Modify Validator
+
+   Query/ search parameter are validated before query. You can modify validation logic by add/remove/modify validators.
+   
+   All validators are extends from Validator.java, such as DomainNameValidator.
 1. Function pick
 
    RDAP server supports all 6 query functions and 3 search functions defined in draft-ietf-weirds-rdap-query-15.
@@ -35,4 +40,14 @@ Add an entry to table ‘RDAP_CONFORMANCE’.
 All columns in this new class will be serialized into JSON, columns with ‘@JsonIgnore’ annotation will not be serialized into JSON.
  * Change Custom column name prefix: 
 Change CUSTOM_PROPERTY_PREFIX in BaseModel, which is the prefix for custom columns, you can modify it to your own nic name.
+1. enable access control
+
+   Access Control is done in AccessControlQueryFilter.
+
+   You can add this filter to add access control function: Modify spring-queryFilter.xml, add ‘accessControlQueryFilter’ item.
+1. enable redirect
+
+   redirect is done in *RedirectQueryFilter.
+
+   You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.
 
