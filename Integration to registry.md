@@ -33,8 +33,7 @@
 The BaseModel has an field ‘customModel’, which is used for representing custom columns.
 
    For example, You want add ‘createTime’ to Domain model, steps : 
- * Add your own RDAP conformance:
-Add an entry to table ‘RDAP_CONFORMANCE’.
+ * Add your own RDAP conformance entry to spring-initData-rdapConformance.xml.
  * Create a new class extending from BaseCustomModel, name may be ‘CnnicDomain’.
  * add ‘createTime’ property into CnnicDomain. Generate get/set method for it.
 All columns in this new class will be serialized into JSON, columns with ‘@JsonIgnore’ annotation will not be serialized into JSON.
@@ -50,4 +49,3 @@ Change CUSTOM_PROPERTY_PREFIX in BaseModel, which is the prefix for custom colum
    redirect is done in *RedirectQueryFilter.
 
    You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.
-
