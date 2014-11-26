@@ -1,4 +1,4 @@
-1. Database configuration
+1. Use database other than MYSQL
 
    RDAP server use MYSQL by default. For other database: 
  * Modify pom.xml, remove mysql dependency. Then add youre database dependency.
