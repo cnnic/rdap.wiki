@@ -1,0 +1,38 @@
+1. Database configuration
+
+   RDAP server use MYSQL by default. For other database: 
+ * Modify pom.xml, remove mysql dependency. Then add youre database dependency.
+ * Config database, see https://github.com/cnnic/rdap/wiki/jdbc.properties
+1. Modify DAO implementation
+
+   Modify all DAO implementation class, such as DomainQueryDaoImpl:
+ * Change DAO implementation according to your own database schema.
+ * Add your custom columns to query result, by wrapping these custom columns into your custom model object, and then set this custom model object into query result model object.
+1. Function pick
+
+   RDAP server supports all 6 query functions and 3 search functions defined in draft-ietf-weirds-rdap-query-15.
+ * IP network query
+ * autonomous system number query
+ * domain query
+ * nameserver query
+ * entity query
+ * help query
+ * domain search
+ * nameserver search
+ * entity search
+
+   You can disable some of these functions by add the URI to ‘notImplementedUri’ property in rdap.properties : https://github.com/cnnic/rdap/wiki/rdap.properties
+1. Add Custom column to model
+
+   All models, such as domain/nameserver, are extending from BaseModel class. 
+The BaseModel has an field ‘customModel’, which is used for representing custom columns.
+
+   For example, You want add ‘createTime’ to Domain model, steps : 
+ * Add your own RDAP conformance:
+Add an entry to table ‘RDAP_CONFORMANCE’.
+ * Create a new class extending from BaseCustomModel, name may be ‘CnnicDomain’.
+ * add ‘createTime’ property into CnnicDomain. Generate get/set method for it.
+All columns in this new class will be serialized into JSON, columns with ‘@JsonIgnore’ annotation will not be serialized into JSON.
+ * Change Custom column name prefix: 
+Change CUSTOM_PROPERTY_PREFIX in BaseModel, which is the prefix for custom columns, you can modify it to your own nic name.
+

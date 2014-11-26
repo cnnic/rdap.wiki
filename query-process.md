@@ -1,1 +1,0 @@
-request -> HttpFilter.preProcess -> QueryParam.fillParam -> QueryFilter.preParamValidate  -> Validator.validate -> QueryFilter.postParamValidate -> Controller.doQuery -> QueryFilter.postQuery -> HttpFilter.postProcess -> JSON response
