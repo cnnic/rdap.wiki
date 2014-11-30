@@ -6,7 +6,7 @@
 1. Modify DAO implementation
 
    Modify all DAO implementation class, such as DomainQueryDaoImpl:
- * Change DAO implementation according to your own database schema.
+ * Change DAO implementation according to your own database schema. See [query DAO](https://github.com/cnnic/rdap/wiki/query-DAO)
  * Add your custom columns to query result, by wrapping these custom columns into your custom model object, and then set this custom model object into query result model object.
 1. Modify Validator
 
