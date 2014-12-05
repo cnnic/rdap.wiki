@@ -1,5 +1,4 @@
-Build war file from source
-
+* Build war file from source
       *  [Install maven3] (http://maven.apache.org/download.cgi#Installation) or higer version
       *  Make a dir used to download source code and build, which is called 'WORK_DIR'
       *  [Download source zip file](https://github.com/cnnic/rdap/archive/dev.zip), unzip it to $WORK_DIR
