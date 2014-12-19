@@ -8,4 +8,5 @@ Steps for adding ‘createTime’ to Domain model:
   All columns in this new class will be serialized into JSON, columns with ‘@JsonIgnore’ annotation will not be serialized into JSON.
 * modify Custom column name prefix:  
   Change CUSTOM_PROPERTY_PREFIX in BaseModel, which is the prefix for custom columns, you can modify it to your own nic name.   
-[use of CustomModel](https://github.com/cnnic/rdap/blob/master/rdap-webapp/src/test/java/org/restfulwhois/rdap/common/util/BaseCustomModelTest.java)
+
+[Usage of CustomModel](https://github.com/cnnic/rdap/blob/master/rdap-webapp/src/test/java/org/restfulwhois/rdap/common/util/BaseCustomModelTest.java)
