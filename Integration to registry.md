@@ -33,4 +33,5 @@
 
    redirect is done in *RedirectQueryFilter.
 
-   You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.
+   You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.  
+1. use [filters](https://github.com/cnnic/rdap/wiki/filter) for custom operations.
