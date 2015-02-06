@@ -39,13 +39,40 @@ All update API can has these parameters:
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 handle  | string | Y | registry-unique identifiers that used to specifically reference an object.
-entities | array | N | entities ids and roles, eg: [{ “handle”:” handle” ： “roles”:[“registrant”, “admnistror”] ]
+entities | array | N | arrays of inner-entity item
 status | array | N | status array, eg:  [“validated”,”redacted”]
-remarks | array | N | remark array, eg:
-links | array | N | signify links to other resources
+remarks | array | N | arrays of remark item
+links | array | N | arrays of link item
 lang | string | N | Language Identifier, eg: "en"
 port43 | string | N | Port 43 WHOIS Server
-customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }      
+customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }   
+
+inner-entity item:   
+
+name | type | not empty | desc
+---- | ---- | ---- | ----
+handle  | string | Y | entity handle
+roles | array | N | [“registrant”, “admnistror”]   
+
+remark item:   
+
+name | type | not empty | desc
+---- | ---- | ---- | ----
+title | string | Y | title of the object
+description | array | N | the purposes of conveying any descriptive text   
+links | array | N | arrays of link item
+
+link item:   
+
+name | type | not empty | desc
+---- | ---- | ---- | ----
+value | string | Y | eg: "http://example.com/context_uri"
+rel | string | N | eg: "self"
+href | string | N | eg: "http://example.com/target_uri"
+hreflang | array | N | eg: [ "en", "ch" ]
+title | string | N | 
+media | string | N | eg: "screen"
+type | string | N | eg: "application/json"
 
 ### Domain
 name | type | not empty | desc
