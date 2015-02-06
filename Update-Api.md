@@ -18,7 +18,8 @@
 "customProperties":{
        "customKey1":"value1",
        "customKey2":"value2"
-}
+}   
+
 #### update
 * HTTP METHOD : PUT
 * URI : /u/{objectType}/{handle}   
@@ -30,6 +31,7 @@
 * HTTP METHOD : DELETE
 * URI : /u/{objectType}/{handle}   
    handle：object handle
+
 ## Api
 ### Query Entity
 
