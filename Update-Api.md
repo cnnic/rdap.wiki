@@ -39,13 +39,13 @@ All update API can has these parameters:
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 handle  | string | Y | registry-unique identifiers that used to specifically reference an object.
-entities | array | N | 
-status | array | N | 
-remarks | array | N | 
+entities | array | N | entities ids and roles, eg: [{ “handle”:” handle” ： “roles”:[“registrant”, “admnistror”] ]
+status | array | N | status array, eg:  [“validated”,”redacted”]
+remarks | array | N | remark array, eg:
 links | array | N | 
-lang | string | N | 
-port43 | string | N | 
-customProperties | object | N |    
+lang | string | N | Language Identifier, eg: "en"
+port43 | string | N | Port 43 WHOIS Server
+customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }      
 
 ### Domain
 name | type | not empty | desc
