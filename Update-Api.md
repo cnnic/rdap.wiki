@@ -44,22 +44,15 @@ status | array | N |
 remarks | array | N | 
 links | array | N | 
 lang | string | N | 
+port43 | string | N | 
 customProperties | object | N |    
 
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-handle  | string | Y | 
 ldhName | string | Y | 
 unicodeName | string | N | unicode name of domain. If is ASCII domain then it is the same as ldhName
 secureDNS | object | N | 
-entities | array | N | 
-status | array | N | 
 publicIds | array | N | 
-remarks | array | N | 
-links | array | N | 
-port43 | string | N | 
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
-lang | string | N | 
-customProperties | object | N | 
