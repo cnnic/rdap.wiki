@@ -35,15 +35,17 @@
 ## create/update body parameter
 ### Common parameter   
 All update API can has these parameters:   
+
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-handle  | string | Y | 
+handle  | string | Y | registry-unique identifiers that used to specifically reference an object.
 entities | array | N | 
 status | array | N | 
 remarks | array | N | 
 links | array | N | 
 lang | string | N | 
 customProperties | object | N |    
+
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
