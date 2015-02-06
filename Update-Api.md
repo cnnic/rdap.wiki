@@ -42,7 +42,7 @@ handle  | string | Y | registry-unique identifiers that used to specifically ref
 entities | array | N | entities ids and roles, eg: [{ “handle”:” handle” ： “roles”:[“registrant”, “admnistror”] ]
 status | array | N | status array, eg:  [“validated”,”redacted”]
 remarks | array | N | remark array, eg:
-links | array | N | 
+links | array | N | signify links to other resources
 lang | string | N | Language Identifier, eg: "en"
 port43 | string | N | Port 43 WHOIS Server
 customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }      
@@ -50,9 +50,9 @@ customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2"
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-ldhName | string | Y | 
+ldhName | string | Y | puny name of domain
 unicodeName | string | N | unicode name of domain. If is ASCII domain then it is the same as ldhName
 secureDNS | object | N | 
-publicIds | array | N | 
+publicIds | array | N | maps a public identifier to an object class, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
