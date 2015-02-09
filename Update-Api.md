@@ -36,16 +36,16 @@
 ### Common parameter   
 All update API can has these parameters:   
 
-name | type | not empty | desc
+name | type | length/range | not empty | desc
 ---- | ---- | ---- | ----
-handle  | string | Y | registry-unique identifiers that used to specifically reference an object.
+handle  | string | 1-100 | Y | registry-unique identifiers that used to specifically reference an object.
 entities | array | N | arrays of inner-entity item
-status | array | N | status array, eg:  [“validated”,”redacted”]
+status | array | 0-20 | N | status array, eg:  [“validated”,”redacted”]
 remarks | array | N | arrays of remark item
-links | array | N | arrays of link item
-lang | string | N | Language Identifier, eg: "en"
-port43 | string | N | Port 43 WHOIS Server
-customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }   
+links | array |  | N | arrays of link item
+lang | string | 0-64 | N | Language Identifier, eg: "en"
+port43 | string | 0-4096 | N | Port 43 WHOIS Server
+customProperties | object |  | N | eg: {"customKey1":"value1","customKey2":"value2" }   
 
 #### inner-entity   
 
