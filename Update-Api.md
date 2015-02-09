@@ -4,7 +4,8 @@
 * URI and parameters must be encoded in UTF-8.
 * Unknown parameters will be ignored.
 * Support IP authentication: request from out of IP white list is not allowed.
-* Request and Response body is in JSON format. See 'Response Code' section for Response code.   
+* Request and Response body is in JSON format. See 'Response Code' section for Response code.  
+* The max length for 'handle' value is 100. All others is 255 by default.
  
 ## common request format   
 #### create
@@ -49,17 +50,17 @@ customProperties | object |  | N | eg: {"customKey1":"value1","customKey2":"valu
 
 #### inner-entity   
 
-name | type | not empty | desc
----- | ---- | ---- | ----
-handle  | string | Y | entity handle
-roles | array | N | [“registrant”, “admnistror”]   
+name | type | length/range  | not empty | desc
+---- | ---- | ---- | ----| ----
+handle  | string | 1-100 | Y | entity handle. Non-exist handle will be ignored.
+roles | array | |  N | eg: [“registrant”, “administror”]   
 
 #### remark   
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 title | string | Y | title of the object
-description | array | N | the purposes of conveying any descriptive text   
+description | array | N | each description length must be [0-255]
 links | array | N | arrays of link item
 
 #### link   
