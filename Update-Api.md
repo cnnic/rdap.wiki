@@ -83,3 +83,8 @@ secureDNS | object | N |
 publicIds | array | N | maps a public identifier to an object class, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
+
+### Nameserver
+### Entity
+### Network
+### As number
