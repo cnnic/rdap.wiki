@@ -47,14 +47,14 @@ lang | string | N | Language Identifier, eg: "en"
 port43 | string | N | Port 43 WHOIS Server
 customProperties | object | N | eg: {"customKey1":"value1","customKey2":"value2" }   
 
-inner-entity item:   
+#### inner-entity item:   
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 handle  | string | Y | entity handle
 roles | array | N | [“registrant”, “admnistror”]   
 
-remark item:   
+#### remark:   
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
@@ -62,7 +62,7 @@ title | string | Y | title of the object
 description | array | N | the purposes of conveying any descriptive text   
 links | array | N | arrays of link item
 
-link item:   
+#### link:   
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
