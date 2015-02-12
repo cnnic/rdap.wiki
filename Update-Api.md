@@ -55,7 +55,7 @@ name | type | length/range  | not empty | desc
 handle  | string | 1-100 | Y | entity handle. Non-exist handle will be ignored.
 roles | array | |  N | eg: [“registrant”, “administror”]   
 
-#### remark   
+#### remark or notice   
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
