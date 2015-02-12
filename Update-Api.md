@@ -5,7 +5,7 @@
 * Unknown parameters will be ignored.
 * Support IP authentication: request from out of IP white list is not allowed.
 * Request and Response body is in JSON format. See 'Response Code' section for Response code.  
-* The max length for 'handle' value is 100. All others is 255 by default.
+* The max length for 'handle' value is 100. All others length is 255 if not specified in the following tables.
  
 ## common request format   
 #### create
