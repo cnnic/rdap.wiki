@@ -75,6 +75,22 @@ title | string | N |
 media | string | N | eg: "screen"
 type | string | N | eg: "application/json"
 
+#### publicId
+
+name | type | not empty | desc
+---- | ---- | ---- | ----
+type | string | N | a string denoting the type of public identifier
+identifier | string | N | a public identifier of the type denoted by 'type'
+
+#### event
+
+name | type | not empty | desc
+---- | ---- | ---- | ----
+eventAction | string | Y | a string denoting the reason for the event
+eventActor | string | N | denoting the actor responsible for the event
+eventDate | string | N | UTC date time. format must be like: 2015-01-01T01:01:01Z
+links | array |  | N | arrays of link item
+
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
