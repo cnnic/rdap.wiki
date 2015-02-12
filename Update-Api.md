@@ -4,7 +4,7 @@
 * URI and parameters must be encoded in UTF-8.
 * Unknown parameters will be ignored.
 * Support IP authentication: request from out of IP white list is not allowed.
-* Request and Response body is in JSON format. See 'Response Code' section for Response code.  
+* Request and Response body is in JSON format.   
 * The max length for 'handle' value is 100. All others length is 255 if not specified in the following tables.
  
 ## common request format   
@@ -26,6 +26,32 @@
 * HTTP METHOD : DELETE
 * URI : /u/{objectType}/{handle}   
    handle：object handle
+
+## common response format   
+
+HTTP status code | service code | body | desc
+---- | ---- | ---- | ----
+200  |  | {"handle":"xxx"} | success response
+not 200  |  | {"handle":"domain-1", "errorCode":400, "subErrorCode":4002, "description":[" Property can’t be empty:ldhName"]} | failure response    
+
+### response code   
+
+HTTP status code | service code | description
+---- | ---- | ----
+200  | | success response
+400  | 4001 | Request data is not valid JSON, or has invalid date type
+400  | 4002 | Property can't be empty
+400  | 4003 | Property exceed max length 
+400  | 4007 | Property must be valid date
+400  | 4008 | Property value is not valid
+400  | 4009 | Unrecognized request URI
+400  | 4010 | Property value must between [xx,xx]
+403  | 4031 | Forbidden
+404  | 4041 | Object not found with handle
+409  | 4091 | Object already exist for handle
+405  | 4031 | METHOD NOT ALLOWED
+415  | 4031 | UNSUPPORTED MEDIA TYPE
+500  | 4031 | INTERNAL SERVER ERROR
 
 ## create/update body parameter
 ### Common parameter   
