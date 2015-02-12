@@ -20,7 +20,7 @@
 * URI : /u/{objectType}/{handle}   
    handle：object handle
 * CONTENT TYPE : 'application/rdap+json' or 'application/json'
-* BODY : same with 'create'   
+* BODY : the same with 'create'   
 
 #### delete
 * HTTP METHOD : DELETE
@@ -49,9 +49,9 @@ HTTP status code | service code | description
 403  | 4031 | Forbidden
 404  | 4041 | Object not found with handle
 409  | 4091 | Object already exist for handle
-405  |  | METHOD NOT ALLOWED
-415  |  | UNSUPPORTED MEDIA TYPE
-500  |  | INTERNAL SERVER ERROR
+405  |  | method not allowed
+415  |  | unsupported media type
+500  |  | internal server error
 
 ## create/update body parameter
 ### Common parameter   
