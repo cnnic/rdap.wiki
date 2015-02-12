@@ -13,14 +13,7 @@
 * URI : /u/{objectType}   
    objectType：domain、nameserver、ip、autnum、entity
 * CONTENT TYPE : 'application/rdap+json' or 'application/json'
-* BODY : JSON formatted. JSON key: 
-  * properties in draft
-  * custom properties:
-"customProperties":{
-       "customKey1":"value1",
-       "customKey2":"value2"
-}   
-
+* BODY : JSON formatted key-value parameters. 
 #### update
 * HTTP METHOD : PUT
 * URI : /u/{objectType}/{handle}   
