@@ -49,9 +49,9 @@ HTTP status code | service code | description
 403  | 4031 | Forbidden
 404  | 4041 | Object not found with handle
 409  | 4091 | Object already exist for handle
-405  | 4031 | METHOD NOT ALLOWED
-415  | 4031 | UNSUPPORTED MEDIA TYPE
-500  | 4031 | INTERNAL SERVER ERROR
+405  |  | METHOD NOT ALLOWED
+415  |  | UNSUPPORTED MEDIA TYPE
+500  |  | INTERNAL SERVER ERROR
 
 ## create/update body parameter
 ### Common parameter   
