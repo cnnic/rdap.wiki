@@ -151,5 +151,12 @@ locality | string | N | the locality. e.g: city
 region | string | N | the region. e.g:state or province
 postalcode | string | N | the postal code
 country | string | N | the country name
+#### telephone in entity
+name | type | not empty | desc
+---- | ---- | ---- | ----
+pref | string | N | http://tools.ietf.org/html/rfc6350#section-5.3
+types | string | N | string of type for multiple http://tools.ietf.org/html/rfc6350#section-5.6, separated by';'
+number | string | Y | telephone number
+extNumber | string | N | extended number
 ### Network
 ### As number
