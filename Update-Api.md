@@ -159,4 +159,15 @@ types | string | N | string of type for multiple http://tools.ietf.org/html/rfc6
 number | string | Y | telephone number
 extNumber | string | N | extended number
 ### Network
+name | type | length/range | not empty | desc
+---- | ---- | ---- | ---- | ----
+startAddress | string | | Y | start IP of this network
+endAddress | string | | Y |  end IP of this network
+ipVersion | string | | Y | 'v4' or 'v6'
+name | string | | N | an identifier assigned to the network registration by the registration holder
+type | string | | N | a string containing an RIR-specific classification of the network
+country | string | | N | a string containing the two-character country code of the network
+parentHandle | string | | N | parent network of this network registration
+cidr | string | | N | formatted network, http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
+
 ### As number
