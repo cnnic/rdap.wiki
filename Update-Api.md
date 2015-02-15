@@ -101,27 +101,32 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 type | string | N | a string denoting the type of public identifier
 identifier | string | N | a public identifier of the type denoted by 'type'
-
 #### event
-
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 eventAction | string | Y | a string denoting the reason for the event
 eventActor | string | N | denoting the actor responsible for the event
 eventDate | string | N | UTC date time.   format must be like: 2015-01-01T01:01:01Z
 links | array |  | N | arrays of link item
-
+#### ipAddresses in nameserver
+name | type | not empty | desc
+---- | ---- | ---- | ----
+ipList | array | N | arrays of IP. IP can be v4 or v6. eg:  [“218.1.1.1”, “2001:db8::”]
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 ldhName | string | Y | puny name of domain
-unicodeName | string | N | unicode name of domain. If is ASCII domain then it is the same as ldhName
+unicodeName | string | N | unicode name of domain. If is ASCII domain then it is the same with ldhName
 secureDNS | object | N | 
 publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
-
 ### Nameserver
+name | type | not empty | desc
+---- | ---- | ---- | ----
+ldhName | string | Y | puny name of nameserver
+unicodeName | string | N | unicode name of nameserver. If is ASCII nameserver then it is the same with ldhName
+ipAddresses | object | N | ipAddresses object
 ### Entity
 ### Network
 ### As number
