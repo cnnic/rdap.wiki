@@ -138,7 +138,7 @@ org | string | | N |
 url | string | 0-4096 | N | http://tools.ietf.org/html/rfc6350#section-6.7.8
 addresses | array | | N | array of address object
 telephones | array | | N | array of address telephones
-publicIds | array | N | the same with domain
+publicIds | array |  | N | the same with domain
 #### address in entity
 name | type | not empty | desc
 ---- | ---- | ---- | ----
