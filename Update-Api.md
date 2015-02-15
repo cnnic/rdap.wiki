@@ -129,7 +129,7 @@ name | type | not empty | desc
 ipList | array | N | arrays of IP. IP can be v4 or v6. eg:  [“218.1.1.1”, “2001:db8::”]
 ### Entity
 name | type | length/range | not empty | desc
----- | ---- | ---- | ----
+---- | ---- | ---- | ---- | ----
 fn | string | | Y | entity name
 kind | string | | N | http://tools.ietf.org/html/rfc6350#section-6.1.4
 email | string | | N | 
