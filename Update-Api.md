@@ -108,10 +108,6 @@ eventAction | string | Y | a string denoting the reason for the event
 eventActor | string | N | denoting the actor responsible for the event
 eventDate | string | N | UTC date time.   format must be like: 2015-01-01T01:01:01Z
 links | array |  | N | arrays of link item
-#### ipAddresses in nameserver
-name | type | not empty | desc
----- | ---- | ---- | ----
-ipList | array | N | arrays of IP. IP can be v4 or v6. eg:  [“218.1.1.1”, “2001:db8::”]
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
@@ -127,6 +123,33 @@ name | type | not empty | desc
 ldhName | string | Y | puny name of nameserver
 unicodeName | string | N | unicode name of nameserver. If is ASCII nameserver then it is the same with ldhName
 ipAddresses | object | N | ipAddresses object
+#### ipAddresses in nameserver
+name | type | not empty | desc
+---- | ---- | ---- | ----
+ipList | array | N | arrays of IP. IP can be v4 or v6. eg:  [“218.1.1.1”, “2001:db8::”]
 ### Entity
+name | type | length/range | not empty | desc
+---- | ---- | ---- | ----
+fn | string | | Y | entity name
+kind | string | | N | http://tools.ietf.org/html/rfc6350#section-6.1.4
+email | string | | N | 
+title | string | | N | http://tools.ietf.org/html/rfc6350#section-6.6.1
+org | string | | N | 
+url | string | 0-4096 | N | http://tools.ietf.org/html/rfc6350#section-6.7.8
+addresses | array | | N | array of address object
+telephones | array | | N | array of address telephones
+publicIds | array | N | the same with domain
+#### address in entity
+name | type | not empty | desc
+---- | ---- | ---- | ----
+pref | string | N | http://tools.ietf.org/html/rfc6350#section-5.3
+types | string | N | string of type for multiple http://tools.ietf.org/html/rfc6350#section-5.6, separated by';'
+postbox | string | N | 
+extendedAddress | string | N | the extended address
+streetAddress | string | N | 
+locality | string | N | the locality. e.g: city
+region | string | N | the region. e.g:state or province
+postalcode | string | N | the postal code
+country | string | N | the country name
 ### Network
 ### As number
