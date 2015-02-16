@@ -110,7 +110,7 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 eventAction | string | Y | a string denoting the reason for the event
 eventActor | string | N | denoting the actor responsible for the event
-eventDate | string | N | UTC date time. Format must be like: 2015-01-01T01:01:01Z
+eventDate | string | Y | UTC date time. Format must be like: 2015-01-01T01:01:01Z
 links | array | N | arrays of link item
 ### Domain
 name | type | not empty | desc
