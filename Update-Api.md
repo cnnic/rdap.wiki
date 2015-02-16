@@ -87,7 +87,7 @@ links | array | N | arrays of link item
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-value | string | N | eg: "http://example.com/context_uri"
+value | string | N | [0-2048]. eg: "http://example.com/context_uri"
 rel | string | N | eg: "self"
 href | string | N | eg: "http://example.com/target_uri"
 hreflang | array | N | eg: [ "en", "ch" ]
