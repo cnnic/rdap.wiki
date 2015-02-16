@@ -61,13 +61,13 @@ name | type | length/range | not empty | desc
 ---- | ---- | ---- | ----| ---- 
 handle  | string | 1-100 | Y | registry-unique identifiers referenced an object. Should be ASCII and '-'/'_'.
 entities | array |  | N | arrays of inner-entity item
-status | array | 0-20 | N | status array, each status length must be [0-20]. eg:  [“validated”,”redacted”]
+status | array | 0-20 | N | status array, each status length must be [0-20]. e.g:  [“validated”,”redacted”]
 remarks | array |  | N | arrays of remark item
 links | array |  | N | arrays of link object
 events | array |  | N | arrays of event object
-lang | string | 0-64 | N | Language Identifier, eg: "en"
+lang | string | 0-64 | N | Language Identifier, e.g: "en"
 port43 | string | 0-4096 | N | Port 43 WHOIS Server
-customProperties | object |  | N | eg: {"customKey1":"value1","customKey2":"value2" }   
+customProperties | object |  | N | e.g: {"customKey1":"value1","customKey2":"value2" }   
 
 #### inner-object
 name | type | length/range  | not empty | desc
@@ -78,7 +78,7 @@ handle  | string | 1-100 | Y | object handle. Non-exist handle will be ignored.
 name | type | length/range  | not empty | desc
 ---- | ---- | ---- | ----| ----
 handle  | string | 1-100 | Y | entity handle. Non-exist handle will be ignored.
-roles | array | |  N | eg: [“registrant”, “administror”]   
+roles | array | |  N | e.g: [“registrant”, “administror”]   
 
 #### remark or notice   
 
@@ -91,13 +91,13 @@ links | array | N | arrays of link object
 #### link   
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-value | string | N | [0-2048]. eg: "http://example.com/context_uri"
-rel | string | N | eg: "self"
-href | string | N | eg: "http://example.com/target_uri"
-hreflang | array | N | eg: [ "en", "ch" ]
+value | string | N | [0-2048]. e.g: "http://example.com/context_uri"
+rel | string | N | e.g: "self"
+href | string | N | e.g: "http://example.com/target_uri"
+hreflang | array | N | e.g: [ "en", "ch" ]
 title | string | N | http://tools.ietf.org/html/rfc5988#section-5
-media | string | N | eg: "screen"
-type | string | N | eg: "application/json"
+media | string | N | e.g: "screen"
+type | string | N | e.g: "application/json"
 
 #### publicId
 
@@ -120,13 +120,13 @@ unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain t
 variants | array | N | array of variant object
 nameservers | array | N | arrays of inner-object item
 secureDNS | object | N | secureDNS object
-publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
+publicIds | array | N | arrays of publicId, e.g: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
 #### variant
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-relation | array | N | array of relation string. eg: [ "registered", "conjoined" ]
+relation | array | N | array of relation string. e.g: [ "registered", "conjoined" ]
 idnTable | string | N | the name of the IDN table of codepoints
 variantNames | array | N | array of variantName object
 #### variantName 
@@ -169,7 +169,7 @@ ipAddresses | object | N | ipAddresses object
 #### ipAddresses in nameserver
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-ipList | array | N | arrays of IP. IP can be v4 or v6. eg:  [“218.1.1.1”, “2001:db8::”]
+ipList | array | N | arrays of IP. IP can be v4 or v6. e.g:  [“218.1.1.1”, “2001:db8::”]
 ### Entity
 name | type | length/range | not empty | desc
 ---- | ---- | ---- | ---- | ----
@@ -186,10 +186,10 @@ publicIds | array |  | N | the same with domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 pref | string | N | http://tools.ietf.org/html/rfc6350#section-5.3
-types | string | N | string of type for multiple http://tools.ietf.org/html/rfc6350#section-5.6, separated by';'
-postbox | string | N | 
+types | string | N | multiple type string separated by ';'. http://tools.ietf.org/html/rfc6350#section-5.6
+postbox | string | N | postbox
 extendedAddress | string | N | the extended address
-streetAddress | string | N | 
+streetAddress | string | N | street address
 locality | string | N | the locality. e.g: city
 region | string | N | the region. e.g:state or province
 postalcode | string | N | the postal code
@@ -211,7 +211,7 @@ name | string | N | an identifier assigned to the network registration by the re
 type | string | N | a string containing an RIR-specific classification of the network
 country | string | N | a string containing the two-character country code of the network
 parentHandle | string | N | parent network of this network registration
-cidr | string | Y | formatted network used to generate self link for query. http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
+cidr | string | Y | formatted network used to generate self link for query. http://tools.ietf.org/html/rfc4632. e.g: 92.168.99.0/24
 ### As number
 name | type | not empty | desc
 ---- | ---- | ---- | ----
