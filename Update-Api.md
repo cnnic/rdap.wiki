@@ -145,19 +145,19 @@ keyData | array | N | array of keyData object
 #### dsData 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-keyTag | int | N | the key tag field of a DNS DS record as specified by RFC 4034
-algorithm | int | N | the algorithm field of a DNS DS record as described by RFC 4034 
-digest | string | N | [0-2048]. the digest field of a DNS DS record as specified by RFC 4034
-digestType | int | N | the digest type field of a DNS DS record as specified by RFC 4034 
+keyTag | int | Y | the key tag field of a DNS DS record as specified by RFC 4034
+algorithm | int | Y | the algorithm field of a DNS DS record as described by RFC 4034 
+digest | string | Y | [0-2048]. the digest field of a DNS DS record as specified by RFC 4034
+digestType | int | Y | the digest type field of a DNS DS record as specified by RFC 4034 
 events | int | N | 
 links | int | N | 
 #### keyData
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-flags | int | N | the flags field value in the DNSKEY record as specified by RFC 4034 
-protocol | int | N | the protocol field value of the DNSKEY record as specified by RFC 4034 
+flags | int | Y | the flags field value in the DNSKEY record as specified by RFC 4034 
+protocol | int | Y | the protocol field value of the DNSKEY record as specified by RFC 4034 
 publicKey | string | N | the public key in the DNSKEY record as specified by RFC 4034 
-algorithm | int | N | the algorithm field of a DNSKEY record as specified by RFC 4034 
+algorithm | int | Y | the algorithm field of a DNSKEY record as specified by RFC 4034 
 events | int | N | 
 links | int | N | 
 ### Nameserver
