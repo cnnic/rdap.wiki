@@ -68,8 +68,12 @@ lang | string | 0-64 | N | Language Identifier, eg: "en"
 port43 | string | 0-4096 | N | Port 43 WHOIS Server
 customProperties | object |  | N | eg: {"customKey1":"value1","customKey2":"value2" }   
 
-#### inner-entity   
+#### inner-object
+name | type | length/range  | not empty | desc
+---- | ---- | ---- | ----| ----
+handle  | string | 1-100 | Y | object handle. Non-exist handle will be ignored.
 
+#### inner-entity   
 name | type | length/range  | not empty | desc
 ---- | ---- | ---- | ----| ----
 handle  | string | 1-100 | Y | entity handle. Non-exist handle will be ignored.
@@ -114,7 +118,7 @@ name | type | not empty | desc
 ldhName | string | Y | puny name of domain
 unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
 variants | array | N | array of variant object
-nameservers | array | N | array of nameserver object
+nameservers | array |  | N | arrays of inner-object item
 secureDNS | object | N | 
 publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
@@ -135,24 +139,24 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 zoneSigned | boolean | N | true if the zone has been signed, false otherwise.
 delegationSigned | boolean | N | boolean true if there are DS records in the parent, false otherwise.
-maxSigLife | int | N | representing the signature life time in seconds to be used when creating the RRSIG DS record in the parent zone
+maxSigLife | int | N | the signature life time in seconds to be used when creating the RRSIG DS record
 dsData | array | N | array of dsData object
 keyData | array | N | array of keyData object
 #### dsData 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-keyTag | int | N | as specified by the key tag field of a DNS DS record as specified by RFC 4034 [RFC4034]
-algorithm | int | N | as specified by the algorithm field of a DNS DS record as described by RFC 4034 in presentation format
-digest | int | N | 
+keyTag | int | N | the key tag field of a DNS DS record as specified by RFC 4034
+algorithm | int | N | the algorithm field of a DNS DS record as described by RFC 4034 
+digest | int | N | the digest field of a DNS DS record as specified by RFC 4034
 events | int | N | 
 links | int | N | 
 #### keyData
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-flags | int | N | the flags field value in the DNSKEY record [RFC4034] in presentation format
-protocol | int | N | the protocol field value of the DNSKEY record [RFC4034] in presentation format
-publicKey | int | N | the public key in the DNSKEY record [RFC4034] in presentation format
-algorithm | int | N | as specified by the algorithm field of a DNSKEY record as specified by RFC 4034 [RFC4034] in presentation format
+flags | int | N | the flags field value in the DNSKEY record [RFC4034]
+protocol | int | N | the protocol field value of the DNSKEY record [RFC4034]
+publicKey | int | N | the public key in the DNSKEY record [RFC4034]
+algorithm | int | N | the algorithm field of a DNSKEY record [RFC4034]
 events | int | N | 
 links | int | N | 
 ### Nameserver
