@@ -61,7 +61,7 @@ name | type | length/range | not empty | desc
 ---- | ---- | ---- | ----| ---- 
 handle  | string | 1-100 | Y | registry-unique identifiers that used to specifically reference an object.
 entities | array |  | N | arrays of inner-entity item
-status | array | | N | status array, each status length must be [0-20]. eg:  [“validated”,”redacted”]
+status | array | 0-20 | N | status array, each status length must be [0-20]. eg:  [“validated”,”redacted”]
 remarks | array |  | N | arrays of remark item
 links | array |  | N | arrays of link item
 lang | string | 0-64 | N | Language Identifier, eg: "en"
