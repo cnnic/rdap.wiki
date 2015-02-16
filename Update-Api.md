@@ -147,16 +147,17 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 keyTag | int | N | the key tag field of a DNS DS record as specified by RFC 4034
 algorithm | int | N | the algorithm field of a DNS DS record as described by RFC 4034 
-digest | int | N | the digest field of a DNS DS record as specified by RFC 4034
+digest | string | N | [0-2048]. the digest field of a DNS DS record as specified by RFC 4034
+digestType | int | N | the digest type field of a DNS DS record as specified by RFC 4034 
 events | int | N | 
 links | int | N | 
 #### keyData
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-flags | int | N | the flags field value in the DNSKEY record [RFC4034]
-protocol | int | N | the protocol field value of the DNSKEY record [RFC4034]
-publicKey | int | N | the public key in the DNSKEY record [RFC4034]
-algorithm | int | N | the algorithm field of a DNSKEY record [RFC4034]
+flags | int | N | the flags field value in the DNSKEY record as specified by RFC 4034 
+protocol | int | N | the protocol field value of the DNSKEY record as specified by RFC 4034 
+publicKey | string | N | the public key in the DNSKEY record as specified by RFC 4034 
+algorithm | int | N | the algorithm field of a DNSKEY record as specified by RFC 4034 
 events | int | N | 
 links | int | N | 
 ### Nameserver
