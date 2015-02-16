@@ -180,9 +180,9 @@ title | string | | N | http://tools.ietf.org/html/rfc6350#section-6.6.1
 org | string | | N | 
 url | string | 0-4096 | N | http://tools.ietf.org/html/rfc6350#section-6.7.8
 addresses | array | | N | array of address object
-telephones | array | | N | array of address telephones
+telephones | array | | N | array of telephone telephones
 publicIds | array |  | N | the same with domain
-#### address in entity
+#### address
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 pref | string | N | http://tools.ietf.org/html/rfc6350#section-5.3
@@ -194,7 +194,7 @@ locality | string | N | the locality. e.g: city
 region | string | N | the region. e.g:state or province
 postalcode | string | N | the postal code
 country | string | N | the country name
-#### telephone in entity
+#### telephone
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 pref | string | N | http://tools.ietf.org/html/rfc6350#section-5.3
