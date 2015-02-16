@@ -59,7 +59,7 @@ All update API can has these parameters:
 
 name | type | length/range | not empty | desc
 ---- | ---- | ---- | ----| ---- 
-handle  | string | 1-100 | Y | registry-unique identifiers that used to specifically reference an object.
+handle  | string | 1-100 | Y | registry-unique identifiers referenced an object. Should be ASCII and '-'/'_'.
 entities | array |  | N | arrays of inner-entity item
 status | array | 0-20 | N | status array, each status length must be [0-20]. eg:  [“validated”,”redacted”]
 remarks | array |  | N | arrays of remark item
