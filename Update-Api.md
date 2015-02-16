@@ -60,9 +60,9 @@ All update API can has these parameters:
 name | type | length/range | not empty | desc
 ---- | ---- | ---- | ----| ---- 
 handle  | string | 1-100 | Y | registry-unique identifiers referenced an object. Should be ASCII and '-'/'_'.
-entities | array |  | N | arrays of inner-entity item
+entities | array |  | N | arrays of inner-entity object
 status | array | 0-20 | N | status array, each status length must be [0-20]. e.g:  [“validated”,”redacted”]
-remarks | array |  | N | arrays of remark item
+remarks | array |  | N | arrays of remark object
 links | array |  | N | arrays of link object
 events | array |  | N | arrays of event object
 lang | string | 0-64 | N | Language Identifier, e.g: "en"
@@ -118,7 +118,7 @@ name | type | not empty | desc
 ldhName | string | Y | puny name of domain
 unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
 variants | array | N | array of variant object
-nameservers | array | N | arrays of inner-object item
+nameservers | array | N | arrays of inner-object object
 secureDNS | object | N | secureDNS object
 publicIds | array | N | arrays of publicId, e.g: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
