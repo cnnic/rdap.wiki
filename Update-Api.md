@@ -175,9 +175,9 @@ name | type | length/range | not empty | desc
 ---- | ---- | ---- | ---- | ----
 fn | string | | Y | entity name
 kind | string | | N | http://tools.ietf.org/html/rfc6350#section-6.1.4
-email | string | | N | 
+email | string | | N | email 
 title | string | | N | http://tools.ietf.org/html/rfc6350#section-6.6.1
-org | string | | N | 
+org | string | | N | org
 url | string | 0-4096 | N | http://tools.ietf.org/html/rfc6350#section-6.7.8
 addresses | array | | N | array of address object
 telephones | array | | N | array of telephone telephones
