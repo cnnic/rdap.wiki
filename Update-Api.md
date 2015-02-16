@@ -63,7 +63,8 @@ handle  | string | 1-100 | Y | registry-unique identifiers referenced an object.
 entities | array |  | N | arrays of inner-entity item
 status | array | 0-20 | N | status array, each status length must be [0-20]. eg:  [“validated”,”redacted”]
 remarks | array |  | N | arrays of remark item
-links | array |  | N | arrays of link item
+links | array |  | N | arrays of link object
+events | array |  | N | arrays of event object
 lang | string | 0-64 | N | Language Identifier, eg: "en"
 port43 | string | 0-4096 | N | Port 43 WHOIS Server
 customProperties | object |  | N | eg: {"customKey1":"value1","customKey2":"value2" }   
@@ -85,17 +86,16 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 title | string | N | title of the object
 description | array | N | each description length must be [0-2048]
-links | array | N | arrays of link item
+links | array | N | arrays of link object
 
 #### link   
-
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 value | string | N | [0-2048]. eg: "http://example.com/context_uri"
 rel | string | N | eg: "self"
 href | string | N | eg: "http://example.com/target_uri"
 hreflang | array | N | eg: [ "en", "ch" ]
-title | string | N | 
+title | string | N | http://tools.ietf.org/html/rfc5988#section-5
 media | string | N | eg: "screen"
 type | string | N | eg: "application/json"
 
@@ -111,7 +111,7 @@ name | type | not empty | desc
 eventAction | string | Y | a string denoting the reason for the event
 eventActor | string | N | denoting the actor responsible for the event
 eventDate | string | Y | UTC date time. Format must be like: 2015-01-01T01:01:01Z
-links | array | N | arrays of link item
+links | array | N | arrays of link object
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
@@ -149,8 +149,8 @@ keyTag | int | Y | the key tag field of a DNS DS record as specified by RFC 4034
 algorithm | int | Y | the algorithm field of a DNS DS record as described by RFC 4034 
 digest | string | Y | [0-2048]. the digest field of a DNS DS record as specified by RFC 4034
 digestType | int | Y | the digest type field of a DNS DS record as specified by RFC 4034 
-events | int | N | 
-links | int | N | 
+links | array | N | arrays of link object
+events | array | N | arrays of event object
 #### keyData
 name | type | not empty | desc
 ---- | ---- | ---- | ----
@@ -158,8 +158,8 @@ flags | int | Y | the flags field value in the DNSKEY record as specified by RFC
 protocol | int | Y | the protocol field value of the DNSKEY record as specified by RFC 4034 
 publicKey | string | N | the public key in the DNSKEY record as specified by RFC 4034 
 algorithm | int | Y | the algorithm field of a DNSKEY record as specified by RFC 4034 
-events | int | N | 
-links | int | N | 
+links | array | N | arrays of link object
+events | array | N | arrays of event object
 ### Nameserver
 name | type | not empty | desc
 ---- | ---- | ---- | ----
