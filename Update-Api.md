@@ -206,12 +206,12 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 startAddress | string| Y | the starting number in the block of network
 endAddress | string | Y |  the ending number in the block of network
-ipVersion | string | Y | 'v4' or 'v6'
+ipVersion | string | N | 'v4' or 'v6'. This value will not affect the real type for startAddress and endAddress.
 name | string | N | an identifier assigned to the network registration by the registration holder
 type | string | N | a string containing an RIR-specific classification of the network
 country | string | N | a string containing the two-character country code of the network
 parentHandle | string | N | parent network of this network registration
-cidr | string | N | formatted network, http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
+cidr | string | Y | formatted network used to generate self link for query. http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
 ### As number
 name | type | not empty | desc
 ---- | ---- | ---- | ----
