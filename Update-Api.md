@@ -106,17 +106,55 @@ name | type | not empty | desc
 ---- | ---- | ---- | ----
 eventAction | string | Y | a string denoting the reason for the event
 eventActor | string | N | denoting the actor responsible for the event
-eventDate | string | N | UTC date time.   format must be like: 2015-01-01T01:01:01Z
+eventDate | string | N | UTC date time. Format must be like: 2015-01-01T01:01:01Z
 links | array | N | arrays of link item
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 ldhName | string | Y | puny name of domain
 unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
+variants | array | N | array of variant object
+nameservers | array | N | array of nameserver object
 secureDNS | object | N | 
 publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
 networkHandle | string | N | network handle for ARPA domain. This value will be ignored if network not exist.
+#### variant
+name | type | not empty | desc
+---- | ---- | ---- | ----
+relation | array | N | array of relation string. eg: [ "registered", "conjoined" ]
+idnTable | string | N | the name of the IDN table of codepoints
+variantNames | array | N | array of variantName object
+#### variantName 
+name | type | not empty | desc
+---- | ---- | ---- | ----
+ldhName | string | N | variant's ldhName
+unicodeName | string | N | variant's unicodeName
+#### secureDNS 
+name | type | not empty | desc
+---- | ---- | ---- | ----
+zoneSigned | boolean | N | true if the zone has been signed, false otherwise.
+delegationSigned | boolean | N | boolean true if there are DS records in the parent, false otherwise.
+maxSigLife | int | N | representing the signature life time in seconds to be used when creating the RRSIG DS record in the parent zone
+dsData | array | N | array of dsData object
+keyData | array | N | array of keyData object
+#### dsData 
+name | type | not empty | desc
+---- | ---- | ---- | ----
+keyTag | int | N | as specified by the key tag field of a DNS DS record as specified by RFC 4034 [RFC4034]
+algorithm | int | N | as specified by the algorithm field of a DNS DS record as described by RFC 4034 in presentation format
+digest | int | N | 
+events | int | N | 
+links | int | N | 
+#### keyData
+name | type | not empty | desc
+---- | ---- | ---- | ----
+flags | int | N | the flags field value in the DNSKEY record [RFC4034] in presentation format
+protocol | int | N | the protocol field value of the DNSKEY record [RFC4034] in presentation format
+publicKey | int | N | the public key in the DNSKEY record [RFC4034] in presentation format
+algorithm | int | N | as specified by the algorithm field of a DNSKEY record as specified by RFC 4034 [RFC4034] in presentation format
+events | int | N | 
+links | int | N | 
 ### Nameserver
 name | type | not empty | desc
 ---- | ---- | ---- | ----
