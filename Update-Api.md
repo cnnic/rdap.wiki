@@ -118,7 +118,7 @@ name | type | not empty | desc
 ldhName | string | Y | puny name of domain
 unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
 variants | array | N | array of variant object
-nameservers | array |  | N | arrays of inner-object item
+nameservers | array | N | arrays of inner-object item
 secureDNS | object | N | 
 publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
