@@ -166,7 +166,7 @@ name | type | not empty | desc
 ldhName | string | Y | puny name of nameserver
 unicodeName | string | N | [0,1024]. If is ASCII nameserver then it is the same with ldhName
 ipAddresses | object | N | ipAddresses object
-#### ipAddresses in nameserver
+#### ipAddresses
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 ipList | array | N | arrays of IP. IP can be v4 or v6. e.g:  [“218.1.1.1”, “2001:db8::”]
