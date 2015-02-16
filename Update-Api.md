@@ -79,8 +79,8 @@ roles | array | |  N | eg: [“registrant”, “administror”]
 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-title | string | Y | title of the object
-description | array | N | each description length must be [0-255]
+title | string | N | title of the object
+description | array | N | each description length must be [0-2048]
 links | array | N | arrays of link item
 
 #### link   
@@ -112,7 +112,7 @@ links | array | N | arrays of link item
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 ldhName | string | Y | puny name of domain
-unicodeName | string | N | unicode name of domain. If is ASCII domain then it is the same with ldhName
+unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
 secureDNS | object | N | 
 publicIds | array | N | arrays of publicId, eg: [{"type":"IANA Registrar ID", "identifier":"1"}]   
 type | string | N | "dnr" for DNR domain, or "arpa" for ARPA domain
@@ -121,7 +121,7 @@ networkHandle | string | N | network handle for ARPA domain. This value will be 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
 ldhName | string | Y | puny name of nameserver
-unicodeName | string | N | unicode name of nameserver. If is ASCII nameserver then it is the same with ldhName
+unicodeName | string | N | [0,1024]. If is ASCII nameserver then it is the same with ldhName
 ipAddresses | object | N | ipAddresses object
 #### ipAddresses in nameserver
 name | type | not empty | desc
@@ -159,21 +159,21 @@ types | string | N | string of type for multiple http://tools.ietf.org/html/rfc6
 number | string | Y | telephone number
 extNumber | string | N | extended number
 ### Network
-name | type | length/range | not empty | desc
----- | ---- | ---- | ---- | ----
-startAddress | string | | Y | the starting number in the block of network
-endAddress | string | | Y |  the ending number in the block of network
-ipVersion | string | | Y | 'v4' or 'v6'
-name | string | | N | an identifier assigned to the network registration by the registration holder
-type | string | | N | a string containing an RIR-specific classification of the network
-country | string | | N | a string containing the two-character country code of the network
-parentHandle | string | | N | parent network of this network registration
-cidr | string | | N | formatted network, http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
+name | type | not empty | desc
+---- | ---- | ---- | ----
+startAddress | string| Y | the starting number in the block of network
+endAddress | string | Y |  the ending number in the block of network
+ipVersion | string | Y | 'v4' or 'v6'
+name | string | N | an identifier assigned to the network registration by the registration holder
+type | string | N | a string containing an RIR-specific classification of the network
+country | string | N | a string containing the two-character country code of the network
+parentHandle | string | N | parent network of this network registration
+cidr | string | N | formatted network, http://tools.ietf.org/html/rfc4632. eg: 92.168.99.0/24
 ### As number
-name | type | length/range | not empty | desc
----- | ---- | ---- | ---- | ----
-startAutnum | string | | Y | the starting number in the block of autonomous system numbers
-endAddress | string | | Y |  the ending number in the block of autonomous system numbers
-name | string | | N | an identifier assigned to the autnum registration by the registration holder
-type | string | | N | a string containing an RIR-specific classification of the autnum
-country | string | | N | a string containing the name of the 2 character country code of the autnum
+name | type | not empty | desc
+---- | ---- | ---- | ----
+startAutnum | string | Y | the starting number in the block of autonomous system numbers
+endAddress | string | Y |  the ending number in the block of autonomous system numbers
+name | string | N | an identifier assigned to the autnum registration by the registration holder
+type | string | N | a string containing an RIR-specific classification of the autnum
+country | string | N | a string containing the name of the 2 character country code of the autnum
