@@ -45,7 +45,7 @@ HTTP status code | service code | description
 400  | 4007 | Property must be valid date
 400  | 4008 | Property value is not valid
 400  | 4009 | Unrecognized request URI
-400  | 4010 | Property value must between [xx,xx]
+400  | 40010 | Property value must between [xx,xx]
 403  | 4031 | Forbidden
 404  | 4041 | Object not found with handle
 409  | 4091 | Object already exist for handle
