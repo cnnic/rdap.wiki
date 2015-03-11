@@ -1,4 +1,12 @@
-The rdap user must has CREATE/DROP/SELECT/INSERT/UPDATE/DELETE/INDEX/ALTER database/table/index privilege.   
+The rdap user must has database/table/index privilege.   
+ * CREATE
+ * DROP
+ * SELECT
+ * INSERT
+ * UPDATE
+ * DELETE
+ * INDEX
+ * ALTER
 
 You can execute following command to get the privilege:   
 ('$MYSQL_PASSWORD' must be replaced by custom username and password)    
