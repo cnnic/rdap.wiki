@@ -39,7 +39,7 @@
 
      Run jwhois command, in Linux/OS X for example:
 	   	```
-		whois -h $PORT43_HOST cnnic.cn     #$PORT43_HOST must be replaced by real port43 host
+		whois -h $PROXY43_HOST cnnic.cn     #$PROXY43_HOST must be replaced by real proxy43 host
 		```
 	It's ok if response contains 'rdapConformance'. 
    * Shutdown
@@ -51,4 +51,4 @@
 
 ### Usage
 
-[api](https://github.com/cnnic/rdap/wiki/Port43-Api-Doc)
+[proxy43 api](https://github.com/cnnic/rdap/wiki/Proxy43-Api-Doc)
