@@ -3,7 +3,7 @@
 1. Fork this project on github, and clone to your workspace. $YOUR_GITHUB_USERNAME is your username.
     ```
     git clone http://github.com/$YOUR_GITHUB_USERNAME/rdap.git
-    cd rdap/rdap-webapp
+    cd rdap/rdap-service
     mvn eclipse:eclipse -Dwtpversion=1.0
     ```
 
