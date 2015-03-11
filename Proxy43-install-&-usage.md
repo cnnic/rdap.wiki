@@ -51,4 +51,4 @@
 
 ### Usage
 
-[proxy43 api](https://github.com/cnnic/rdap/wiki/Proxy43-Api-Doc)
+[proxy43 api](https://github.com/cnnic/rdap/wiki/Proxy43-Api)
