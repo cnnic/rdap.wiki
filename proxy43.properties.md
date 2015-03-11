@@ -1,4 +1,4 @@
-proxy43.properties is port43 configuration file.
+proxy43.properties is proxy43 configuration file, which should be put in the proxy43 jar folder.
 
    ``` 
       #RDAP server base URL.
