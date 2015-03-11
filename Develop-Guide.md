@@ -9,11 +9,11 @@
 
 1. Import the following project to eclipse: 
    ```
-      rdap-webapp 
+      rdap-service 
    ```
 
 ## Code Conversion
-We follows [Checkstyle](http://checkstyle.sourceforge.net/) conventions. Refer to this [checkstyle.xml](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-webapp/checkstyle/checkstyle.xml) config file for further detail.
+We follows [Checkstyle](http://checkstyle.sourceforge.net/) conventions. Refer to this [checkstyle.xml](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-service/checkstyle/checkstyle.xml) config file for further detail.
 ## Generate Java Doc
 
    ```
