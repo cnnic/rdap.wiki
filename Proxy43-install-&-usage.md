@@ -24,7 +24,7 @@
 
    You can edit this file for production use, see [here](proxy43.properties)
 
-4. Start up. Must use root user.
+4. Start up. **Must use root user**.
    * Start up
 	   
 		```
