@@ -1,11 +1,3 @@
-1. Use database other than MYSQL  
-   RDAP server use MYSQL by default. For other database: 
- * Modify pom.xml, remove mysql dependency. Then add your database dependency.
- * Modify database configuration: see [jdbc.properties](https://github.com/cnnic/rdap/wiki/jdbc.properties)
-1. Modify DAO implementation   
-   Modify all DAO implementation class, such as DomainQueryDaoImpl:
- * Change DAO implementation according to your own database schema. See [query DAO](https://github.com/cnnic/rdap/wiki/query-DAO)
- * Add your [custom properties](https://github.com/cnnic/rdap/wiki/custom-properties) to query result.   
 1. Modify Validator  
    Query/ search parameter are validated before query. You can modify validation logic by add/remove/modify validators.     
    All validators are extends from [Validator.java](https://github.com/cnnic/rdap/tree/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/common/validation), such as [DomainNameValidator](https://github.com/cnnic/rdap/blob/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/domain/validator/DomainNameValidator.java).
