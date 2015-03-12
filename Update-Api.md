@@ -6,7 +6,7 @@ The RDAP data can be updated by Update API.
 * Unknown parameters will be ignored.
 * Support IP authentication: request from out of IP white list is not allowed.
 * Request and Response body is in JSON format.   
-* The max length for 'handle' value is 100. All others length is 255 if not specified in the following tables.
+* About 'handle': Should be in [ASCII - _]. The max length for 'handle' value is 100. All others length is 255 if not specified in the following tables.
  
 ## common request format   
 #### create
