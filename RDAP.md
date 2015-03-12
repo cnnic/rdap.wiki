@@ -1,4 +1,4 @@
-1. Introduction
+1. [Introduction](https://github.com/cnnic/rdap/wiki/Introduction)
 1. Install
 1. Configuration
 1. Query
