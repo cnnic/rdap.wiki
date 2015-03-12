@@ -1,4 +1,4 @@
-## Brief Introduction Of Use
+## Introduction Of Use
 * Only support jwhois client
 * Response is JSON formatted
 
@@ -12,7 +12,7 @@ whois [type] [parameter]
     parameter: query parameter.
 ```
 
-## Detail Api
+## Api
 ### Query IP
 ```
 whois {IP}
