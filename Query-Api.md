@@ -76,7 +76,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/help
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-help) for the response body.
 
-### Query Domain Search
+### Search Domain
 
 ```
 URI: /domains?name=<domain search pattern>
@@ -84,7 +84,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-search) for the response body.
 
-### Query Name Server Search
+### Search Name Server 
 
 ```
 URI: /nameservers?name=<nameserver search pattern>
@@ -96,7 +96,7 @@ http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-search) for the response body.
 
-### Query Entity Search
+### Search Entity 
 
 ```
 URI: /entities?fn=<entity name search pattern>
