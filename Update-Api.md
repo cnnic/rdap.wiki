@@ -133,7 +133,7 @@ variantNames | array | N | array of variantName object
 #### variantName 
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-ldhName | string | N | variant's ldhName
+ldhName | string | N | variant's ldhName.Can't contain last '.' of domain. Must be lowercased.
 unicodeName | string | N | variant's unicodeName
 #### secureDNS 
 name | type | not empty | desc
@@ -164,7 +164,7 @@ events | array | N | arrays of event object
 ### Nameserver
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-ldhName | string | Y | puny name of nameserver
+ldhName | string | Y | puny name of nameserver. Can't contain last '.' of domain. Must be lowercased.
 unicodeName | string | N | [0,1024]. If is ASCII nameserver then it is the same with ldhName
 ipAddresses | object | N | ipAddresses object
 #### ipAddresses
