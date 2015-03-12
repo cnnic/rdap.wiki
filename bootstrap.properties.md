@@ -1,9 +1,9 @@
-$TOMCAT_HOME/webapps/rdap/WEB-INF/classes/bootstrap.properties
+$TOMCAT_HOME/webapps/rdap/WEB-INF/classes/bootstrap.properties   
 
-This is used for bootstrap service.
+This is used for bootstrap service.   
+The default config will not synchronize data from IANA.   
 
-(lines start with '#' are comments)
-
+(lines start with '#' are comments)   
 ```
 #bootstrap registry base URL
 bootstrapRegistryBaseUrl=http://218.241.106.159/
