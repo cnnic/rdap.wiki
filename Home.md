@@ -1,1 +1,1 @@
-Welcome to the rdap wiki!
+[RDAP reference](https://github.com/cnnic/rdap/wiki/RDAP)
