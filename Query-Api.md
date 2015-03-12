@@ -25,6 +25,22 @@ Examples:
 	```
 ($BASE64_ENCODED_USERNAME_PASSWORD must be replaced by base64 encoded "username:password" string. Certificate for rdap.restfulwhois.org is [here](https://github.com/cnnic/rdap/raw/master/rdap-webapp/build/rdap.cer))
 
+## Response Code
+Response Code         | When
+------------- | -------------
+200 | Ok
+404 | Not found for query
+400 | Request uri is invalid, or parameter is invalid
+422 | Unsupported search string : more than one '\*' in q, or q starts with '\*', or q is '\*'
+415 | Request with invalid media type: 'Accept' header is not 'application/rdap+json'
+401 | Unauthorized: authentication failed
+403 | Forbidden: the query object is forbidden for this client
+405 | Method Not Allowed. Only 'GET' method is allowed
+500 | Internal Server Error
+301 | Moved Permanently, client should request for the url by 'Location' in Response header
+429 | Too Many Requests, client should wait for a moment before query
+509 | Bandwidth Limit Exceeded: server is busy, client should try later
+
 ## Api
 ### Query Entity
 ```
@@ -107,19 +123,3 @@ http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
 http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-search) for the response body.
-
-## Response Code
-Response Code         | When
-------------- | -------------
-200 | Ok
-404 | Not found for query
-400 | Request uri is invalid, or parameter is invalid
-422 | Unsupported search string : more than one '\*' in q, or q starts with '\*', or q is '\*'
-415 | Request with invalid media type: 'Accept' header is not 'application/rdap+json'
-401 | Unauthorized: authentication failed
-403 | Forbidden: the query object is forbidden for this client
-405 | Method Not Allowed. Only 'GET' method is allowed
-500 | Internal Server Error
-301 | Moved Permanently, client should request for the url by 'Location' in Response header
-429 | Too Many Requests, client should wait for a moment before query
-509 | Bandwidth Limit Exceeded: server is busy, client should try later
