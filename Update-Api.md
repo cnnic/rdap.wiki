@@ -1,4 +1,5 @@
-##  Introduction Of Use
+The RDAP data can be updated by Update API.   
+##  Introduction Of Usage
 * All Update API prefix: /u/
 * Content type must be 'application/rdap+json' or 'application/json', in 'Content-Type' header.
 * URI and parameters must be encoded in UTF-8.
