@@ -1,4 +1,4 @@
-This will show how to add your custom properties/key-values to query result.  
+This will show how to add your custom properties(key-value) to query response.  
 
 All models, such as domain, are extending from BaseModel class.    
 The BaseModel has an MAP type field ‘customProperties’, which is used for custom key-value.  
