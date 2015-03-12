@@ -14,6 +14,7 @@ bootstrapRegistryUriForAs=as.jsp
 bootstrapRegistryUriForIpv4=ipv4.jsp
 #bootstrap uri for ipv6
 bootstrapRegistryUriForIpv6=ipv6.jsp
-#cron.bootstrap. ref [Quartz cron expression](http://quartz-scheduler.org/api/2.2.0/org/quartz/CronExpression.html)
+#CronExpression
 cron.bootstrap=0 0 0 1 1 ?
-```
+```   
+for CronExpression, please ref [Quartz cron expression](http://quartz-scheduler.org/api/2.2.0/org/quartz/CronExpression.html)
