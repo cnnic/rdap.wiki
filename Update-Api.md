@@ -116,7 +116,7 @@ links | array | N | arrays of link object
 ### Domain
 name | type | not empty | desc
 ---- | ---- | ---- | ----
-ldhName | string | Y | puny name of domain
+ldhName | string | Y | puny name of domain. Can't contain last '.' of domain. Must be lowercased.
 unicodeName | string | N |[0,1024]. unicode name of domain. If is ASCII domain then it is the same with ldhName
 variants | array | N | array of variant object
 nameservers | array | N | arrays of inner-object object
