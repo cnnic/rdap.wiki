@@ -4,7 +4,7 @@
 1. [Query](https://github.com/cnnic/rdap/wiki/Query-Api)
 1. [Update](https://github.com/cnnic/rdap/wiki/Update-Api)
 1. [Proxy43](https://github.com/cnnic/rdap/wiki/Proxy43-Api)
-1. Customize & Develop
+1. [Customize and Develop](https://github.com/cnnic/rdap/wiki/Customize-and-Develop)
 1. [Known Issues](Known Issues)
 1. [Notice](Notice)
 1. [Develop Guide](Develop Guide)
