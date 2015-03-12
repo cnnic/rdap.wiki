@@ -1,4 +1,4 @@
-1. [use-registry-database](https://github.com/cnnic/rdap/wiki/Customize-and-Develop:use-registry-database)
+1. [Use registry database](https://github.com/cnnic/rdap/wiki/Customize-and-Develop:use-registry-database)
 1. Function pick   
    RDAP server supports all 6 query functions and 3 search functions defined in draft-ietf-weirds-rdap-query-15.   
  * IP network query
