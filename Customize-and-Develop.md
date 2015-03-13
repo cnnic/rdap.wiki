@@ -17,8 +17,7 @@
 
 1. Enable access control   
    Access Control is done in AccessControlQueryFilter.   
-   You can add this filter to add access control function: Modify spring-queryFilter.xml, add ‘accessControlQueryFilter’ item.   
-
+   You can enable access control by adding 'accessControlQueryFilter' to [queryFilter](query filter).   
 1. Enable redirect   
    Redirect is done in *RedirectQueryFilter.   
    You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.  
