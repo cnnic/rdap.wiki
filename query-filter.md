@@ -1,4 +1,5 @@
-Query filter modify query response before/after query process.   
+Query filter can modify query response before/after query process.   
+
 Query filter is configged in $TOMCAT_HOME/webapps/rdap/WEB-INF/classes/spring/spring-queryFilter.xml.   
 
 
