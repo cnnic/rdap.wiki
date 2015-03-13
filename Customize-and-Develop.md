@@ -17,9 +17,9 @@
 
 1. Enable/disable access control   
    Access Control is done in AccessControlQueryFilter.   
-   You can enable/disable access control by configging 'accessControlQueryFilter' in [queryFilter](query filter).   
+   You can enable/disable access control by configuring 'accessControlQueryFilter' in [queryFilter](query filter).   
 1. Enable/disable redirect   
    Redirect is done in *RedirectQueryFilter.   
-   You can enable/disable redirect by configging these filters in [queryFilter](query filter).   
+   You can enable/disable redirect by configuring these filters in [queryFilter](query filter).   
 1. You can add custom features by adding [queryFilter](query filter).  
 1. [Vcard extension](https://github.com/cnnic/rdap/wiki/vcard extension).  
