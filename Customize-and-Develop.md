@@ -15,11 +15,11 @@
    Query/search parameter are validated before query. You can modify validation logic by add/remove/modify validators.     
    All validators are extends from [Validator.java](https://github.com/cnnic/rdap/tree/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/common/validation), such as [DomainNameValidator](https://github.com/cnnic/rdap/blob/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/domain/validator/DomainNameValidator.java).   
 
-1. Enable access control   
+1. Enable/disable access control   
    Access Control is done in AccessControlQueryFilter.   
-   You can enable access control by adding 'accessControlQueryFilter' to [queryFilter](query filter).   
-1. Enable redirect   
+   You can enable/disable access control by configging 'accessControlQueryFilter' in [queryFilter](query filter).   
+1. Enable/disable redirect   
    Redirect is done in *RedirectQueryFilter.   
-   You can add this filter to add redirect function: Modify spring-queryFilter.xml, add ‘*RedirectQueryFilter’  items.  
-1. Add custom features by using [filters](https://github.com/cnnic/rdap/wiki/filter).  
+   You can enable/disable redirect by configging these filters in [queryFilter](query filter).   
+1. Add custom features by adding [queryFilter](query filter).  
 1. [Vcard extension](https://github.com/cnnic/rdap/wiki/vcard extension).  
