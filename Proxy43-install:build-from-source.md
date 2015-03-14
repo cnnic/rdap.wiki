@@ -2,7 +2,7 @@ Build from source
 skip the following 3 steps if you have build rdap-webapp already   
 *  [Install maven3] (http://maven.apache.org/download.cgi#Installation) or higer version
 *  Make a dir used to download source code and build, which is called 'WORK_DIR'
-*  [Download source zip file](https://github.com/cnnic/rdap/archive/dev.zip), remame to rdap.zip, unzip it to $WORK_DIR
+*  [Download source zip file](https://github.com/cnnic/rdap/archive/master.zip), remame to rdap.zip, unzip it to $WORK_DIR
 *  Build project:
 
 		```
