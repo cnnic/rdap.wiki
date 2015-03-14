@@ -11,14 +11,14 @@ Examples:
 * Request without authentication:
 
 	```
-		Request URL: http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
+		Request URL: http://rdap.restfulwhois.org/entity/et-1
 		Request Method:GET
 		Accept:application/rdap+json
 	```
 * Request with HTTP BASIC authentication: 
 
 	```
-		Request URL: https://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
+		Request URL: https://rdap.restfulwhois.org/entity/et-1
 		Request Method:GET
 		Accept:application/rdap+json
 		Authorization: BASIC $BASE64_ENCODED_USERNAME_PASSWORD
@@ -45,7 +45,7 @@ Response Code         | When
 ### Query Entity
 ```
 URI: /entity/<handle>
-Example: http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
+Example: http://rdap.restfulwhois.org/entity/et-1
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-query) for the response body.
 
@@ -53,7 +53,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/entity/et-1
 
 ```
 URI: /nameserver/<name server name>
-Example: http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
+Example: http://rdap.restfulwhois.org/nameserver/xn--1-dr6av31f.xn--0zwm56d.xn--fiqs8s
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-query) for the response body.
 
@@ -61,7 +61,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/nameserver/xn--1-dr6av31f
 
 ```
 URI: /domain/<domain name>
-Example: http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
+Example: http://rdap.restfulwhois.org/domain/cnnic.cn
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-query) for the response body.
 
@@ -71,8 +71,8 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/domain/cnnic.cn
 URI: /ip/<IP address> or ip/<CIDR prefix>/<CIDR length>
 
 Example:
-http://rdap.restfulwhois.org/.well-known/rdap/ip/218.0.0.3
-http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
+http://rdap.restfulwhois.org/ip/218.0.0.3
+http://rdap.restfulwhois.org/ip/218.241.0.0/30
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-IP-network-query) for the response body.
 
@@ -80,7 +80,7 @@ http://rdap.restfulwhois.org/.well-known/rdap/ip/218.241.0.0/30
 
 ```
 URI: /autnum/<autonomous system number>
-Example: http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
+Example: http://rdap.restfulwhois.org/autnum/1
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-autnum-query) for the response body.
 
@@ -88,7 +88,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/autnum/1
 
 ```
 URI: /help
-Example: http://rdap.restfulwhois.org/.well-known/rdap/help
+Example: http://rdap.restfulwhois.org/help
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-help) for the response body.
 
@@ -96,7 +96,7 @@ Example: http://rdap.restfulwhois.org/.well-known/rdap/help
 
 ```
 URI: /domains?name=<domain search pattern>
-Example: http://rdap.restfulwhois.org/.well-known/rdap/domains?name=c*
+Example: http://rdap.restfulwhois.org/domains?name=c*
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-search) for the response body.
 
@@ -107,8 +107,8 @@ URI: /nameservers?name=<nameserver search pattern>
 URI: /nameservers?ip=<IP Network search pattern>
 
 Example:
-http://rdap.restfulwhois.org/.well-known/rdap/nameservers?name=n*cn
-http://rdap.restfulwhois.org/.well-known/rdap/nameservers?ip=218.241.111.96
+http://rdap.restfulwhois.org/nameservers?name=n*cn
+http://rdap.restfulwhois.org/nameservers?ip=218.241.111.96
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-nameserver-search) for the response body.
 
@@ -119,7 +119,7 @@ URI: /entities?fn=<entity name search pattern>
 URI: /entities?handle=<entity handle search pattern>
 
 Example:
-http://rdap.restfulwhois.org/.well-known/rdap/entities?fn=Jo*n
-http://rdap.restfulwhois.org/.well-known/rdap/entities?handle=et*
+http://rdap.restfulwhois.org/entities?fn=Jo*n
+http://rdap.restfulwhois.org/entities?handle=et*
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-search) for the response body.
