@@ -2,12 +2,12 @@
 1. Get executable jar file 'rdap-proxy43-jar-with-dependencies.jar'. 
 
    There are two methods to get this file:
-   * Get from [here](https://github.com/cnnic/rdap/raw/dev/rdap-proxy43/build/rdap-proxy43-jar-with-dependencies.jar) for jar builded with JDK7.
+   * Get from [here](https://github.com/cnnic/rdap/raw/master/rdap-proxy43/build/rdap-proxy43-jar-with-dependencies.jar) for jar builded with JDK7.
    * [Build from source] (https://github.com/cnnic/rdap/wiki/Proxy43-install:build-from-source)
      
 2. Copy rdap-proxy43-jar-with-dependencies.jar to proxy43 install directory, and we call it $PROXY43_INSTALL_DIR.
 
-3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/dev/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.
+3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.
 
    You can edit this file for production use, see [here](proxy43.properties)
 
