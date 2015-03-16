@@ -8,10 +8,9 @@
 2. Copy rdap-proxy43-jar-with-dependencies.jar to proxy43 install directory, and we call it $PROXY43_INSTALL_DIR.
 
 3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.   
-   Change 'rdapServerBaseUrl' value to your RDAP service URL, in proxy43.properties.   
-   You can edit this file for production use, see [here](proxy43.properties)
+   Change 'rdapServerBaseUrl' value to your RDAP service URL, in [proxy43.properties](proxy43.properties).   
 
-4. Start up. **Must use root user**.
+4. Start and shutdown. **Must use root user**.
    * Start up
 	   
 		```
@@ -35,7 +34,9 @@
 		cd $PROXY43_INSTALL_DIR		#$PROXY43_INSTALL_DIR must be replaced by real dir
 		java -jar rdap-proxy43-jar-with-dependencies.jar shutdown
 		```
+   * Log   
+     Log file is #$PROXY43_INSTALL_DIR/logs/proxy43.log.   
 
-### Usage
+### Api
 
 [proxy43 api](https://github.com/cnnic/rdap/wiki/Proxy43-Api)
