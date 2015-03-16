@@ -10,7 +10,7 @@
 3. Download configuration file "proxy43.properties" from [here](https://raw.githubusercontent.com/cnnic/rdap/master/rdap-proxy43/src/main/resources/proxy43.properties), and copy it to $PROXY43_INSTALL_DIR.   
    Change 'rdapServerBaseUrl' value to your RDAP service URL, in [proxy43.properties](proxy43.properties).   
 
-4. Start and shutdown. **Must use root user**.
+4. Start up and shutdown. **Must use root user**.
    * Start up
 	   
 		```
