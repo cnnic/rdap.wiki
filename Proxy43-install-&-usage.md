@@ -35,7 +35,7 @@
 		java -jar rdap-proxy43-jar-with-dependencies.jar shutdown
 		```
    * Log   
-     Log file is #$PROXY43_INSTALL_DIR/logs/proxy43.log.   
+     Log file is $PROXY43_INSTALL_DIR/logs/proxy43.log.   
 
 ### Api
 
