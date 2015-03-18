@@ -9,9 +9,9 @@ The rdap user must has database/table/index privilege.
  * ALTER
 
 You can execute following command to get these privilege:   
-('$MYSQL_PASSWORD' must be replaced by custom username and password)    
+($RDAP_SERVER_IP must change to rdap server IP, $MYSQL_PASSWORD change to 'rdap' user's password)   
 ```
-GRANT ALL PRIVILEGES ON *.* TO 'rdap'@'%' IDENTIFIED BY '$MYSQL_PASSWORD';
+GRANT ALL PRIVILEGES ON *.* TO 'rdap'@'$RDAP_SERVER_IP' IDENTIFIED BY '$MYSQL_PASSWORD';
 FLUSH PRIVILEGES;
 ```   
 
