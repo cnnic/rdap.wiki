@@ -35,4 +35,6 @@ ipWhiteListForUpdateApi=127.0.0.1;0:0:0:0:0:0:0:1
 #'/entity/' '/entities' '/nameserver/' '/nameservers' '/autnum/' '/ip/'  and splited by ';' .
 # else the valid values is null
 notImplementedUri=
+#custom property prefix, NIC name is recommended.
+customPropertyPrefix=cnnic_
 ```
