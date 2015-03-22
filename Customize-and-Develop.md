@@ -13,7 +13,7 @@
    You can disable some of these functions by add the URI to ‘notImplementedUri’ property in [rdap.properties](https://github.com/cnnic/rdap/wiki/rdap.properties).   
 1. Customize Validator  
    Query/search parameter are validated before query. You can modify validation logic by add/remove/modify validators.     
-   All validators are extends from [Validator.java](https://github.com/cnnic/rdap/tree/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/common/validation), such as [DomainNameValidator](https://github.com/cnnic/rdap/blob/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/domain/validator/DomainNameValidator.java).   
+   All validators are extends from [Validator.java](https://github.com/cnnic/rdap/tree/master/rdap-webapp/src/main/java/org/restfulwhois/rdap/core/common/validation), such as [DomainNameValidator](https://github.com/cnnic/rdap/blob/master/rdap-service/src/main/java/org/restfulwhois/rdap/core/domain/validator/DomainNameValidator.java).   
 
 1. Enable/disable access control   
    Access Control is done in AccessControlQueryFilter.   
