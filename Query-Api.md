@@ -95,16 +95,23 @@ Example: http://rdap.restfulwhois.org/help
 ### Search Domain
 
 ```
-URI: /domains?name=<domain search pattern>
-Example: http://rdap.restfulwhois.org/domains?name=c*
-```
+URI:    
+/domains?name=<domain search pattern>   
+/domains?nsLdhName=<ns ldhName search pattern>   
+/domains?nsIp=<ns IP>   
+Example:    
+http://rdap.restfulwhois.org/domains?name=c*   
+http://rdap.restfulwhois.org/domains?nsLdhName=ns1.host*.cn   
+http://rdap.restfulwhois.org/domains?nsIp=218.241.111.96   
+``` 
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-domain-search) for the response body.
 
 ### Search Name Server 
 
 ```
-URI: /nameservers?name=<nameserver search pattern>
-URI: /nameservers?ip=<IP Network search pattern>
+URI:    
+/nameservers?name=<nameserver search pattern>   
+/nameservers?ip=<IP Network search pattern>   
 
 Example:
 http://rdap.restfulwhois.org/nameservers?name=n*cn
@@ -115,11 +122,12 @@ http://rdap.restfulwhois.org/nameservers?ip=218.241.111.96
 ### Search Entity 
 
 ```
-URI: /entities?fn=<entity name search pattern>
-URI: /entities?handle=<entity handle search pattern>
+URI:    
+/entities?fn=<entity name search pattern>   
+/entities?handle=<entity handle search pattern>   
 
-Example:
-http://rdap.restfulwhois.org/entities?fn=Jo*n
-http://rdap.restfulwhois.org/entities?handle=et*
+Example:   
+http://rdap.restfulwhois.org/entities?fn=Jo*n   
+http://rdap.restfulwhois.org/entities?handle=et*   
 ```
 [Click here](https://github.com/cnnic/rdap/wiki/The-response-of-the-entity-search) for the response body.
