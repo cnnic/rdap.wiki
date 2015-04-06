@@ -40,3 +40,5 @@ Query filter is configged in $TOMCAT_HOME/webapps/rdap/WEB-INF/classes/spring/sp
 		<ref bean="rdapConformanceQueryFilter" />
 	</util:list>
 ```
+
+![architecture](https://raw.githubusercontent.com/cnnic/rdap/master/doc/image/classdiagram/filters.png)
